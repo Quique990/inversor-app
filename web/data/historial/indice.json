@@ -60,5 +60,18 @@
    "shock_petroleo",
    "desescalada_acuerdo"
   ]
+ },
+ {
+  "fecha": "2026-11-29",
+  "postura": "precaucion",
+  "puntuacion": 8.7,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "shock_petroleo",
+   "elecciones_politica",
+   "aranceles_sanciones",
+   "banco_central_relaja"
+  ]
  }
 ]
