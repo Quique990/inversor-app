@@ -73,5 +73,18 @@
    "aranceles_sanciones",
    "banco_central_relaja"
   ]
+ },
+ {
+  "fecha": "2026-11-30",
+  "postura": "precaucion",
+  "puntuacion": 5.6,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "elecciones_politica",
+   "shock_petroleo",
+   "aranceles_sanciones",
+   "desastre_natural"
+  ]
  }
 ]

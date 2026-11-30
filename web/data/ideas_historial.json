@@ -8,13 +8,23 @@
    "precio_desde": 106.5,
    "ref_desde": 161.05999755859375,
    "senal_desde": 6,
-   "resultado_pct": -0.06,
-   "referencia_pct": 2.73
+   "resultado_pct": -0.16,
+   "referencia_pct": 4.15
+  },
+  {
+   "id": "DFEN",
+   "tema": "Defensa",
+   "desde": "2026-11-30",
+   "precio_desde": 50.64,
+   "ref_desde": 167.74000549316406,
+   "senal_desde": 6,
+   "resultado_pct": 0.0,
+   "referencia_pct": 0.0
   }
  ],
  "resumen": {
   "cerrados": 0,
-  "abiertos": 1,
+  "abiertos": 2,
   "ganan_a_referencia": 0,
   "ventaja_media_pct": null
  }
