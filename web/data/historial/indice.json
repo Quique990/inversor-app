@@ -86,5 +86,18 @@
    "aranceles_sanciones",
    "desastre_natural"
   ]
+ },
+ {
+  "fecha": "2026-12-01",
+  "postura": "mantener_plan",
+  "puntuacion": 1.7,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "elecciones_politica",
+   "aranceles_sanciones",
+   "banco_central_endurece",
+   "shock_petroleo"
+  ]
  }
 ]
