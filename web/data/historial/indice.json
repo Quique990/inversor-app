@@ -99,5 +99,18 @@
    "banco_central_endurece",
    "shock_petroleo"
   ]
+ },
+ {
+  "fecha": "2026-12-02",
+  "postura": "precaucion",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "shock_petroleo",
+   "aranceles_sanciones",
+   "banco_central_endurece",
+   "elecciones_politica"
+  ]
  }
 ]

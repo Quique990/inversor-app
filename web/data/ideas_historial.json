@@ -8,8 +8,8 @@
    "precio_desde": 106.5,
    "ref_desde": 161.05999755859375,
    "senal_desde": 6,
-   "resultado_pct": -0.02,
-   "referencia_pct": 4.47
+   "resultado_pct": -0.49,
+   "referencia_pct": 5.1
   },
   {
    "id": "DFEN",
@@ -18,13 +18,23 @@
    "precio_desde": 50.64,
    "ref_desde": 167.74000549316406,
    "senal_desde": 6,
-   "resultado_pct": 0.2,
-   "referencia_pct": 0.31
+   "resultado_pct": 1.52,
+   "referencia_pct": 0.92
+  },
+  {
+   "id": "XDW0",
+   "tema": "Energía (petroleras)",
+   "desde": "2026-12-02",
+   "precio_desde": 70.65,
+   "ref_desde": 169.27999877929688,
+   "senal_desde": 9,
+   "resultado_pct": 0.0,
+   "referencia_pct": 0.0
   }
  ],
  "resumen": {
   "cerrados": 0,
-  "abiertos": 2,
+  "abiertos": 3,
   "ganan_a_referencia": 0,
   "ventaja_media_pct": null
  }
