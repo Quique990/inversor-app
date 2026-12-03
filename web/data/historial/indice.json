@@ -112,5 +112,17 @@
    "banco_central_endurece",
    "elecciones_politica"
   ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "postura": "mantener_plan",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "aranceles_sanciones",
+   "shock_petroleo",
+   "elecciones_politica"
+  ]
  }
 ]
