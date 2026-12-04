@@ -124,5 +124,18 @@
    "shock_petroleo",
    "elecciones_politica"
   ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "postura": "mantener_plan",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "elecciones_politica",
+   "banco_central_endurece",
+   "aranceles_sanciones",
+   "shock_petroleo"
+  ]
  }
 ]
