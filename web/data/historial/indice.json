@@ -162,5 +162,17 @@
    "aranceles_sanciones",
    "elecciones_politica"
   ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "postura": "precaucion",
+  "puntuacion": 2.7,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "elecciones_politica",
+   "shock_petroleo",
+   "aranceles_sanciones"
+  ]
  }
 ]
