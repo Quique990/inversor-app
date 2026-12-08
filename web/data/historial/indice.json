@@ -174,5 +174,16 @@
    "shock_petroleo",
    "aranceles_sanciones"
   ]
+ },
+ {
+  "fecha": "2026-12-08",
+  "postura": "precaucion",
+  "puntuacion": 4.1,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "aranceles_sanciones",
+   "shock_petroleo"
+  ]
  }
 ]
