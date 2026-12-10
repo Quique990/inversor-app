@@ -1,0 +1,1685 @@
+{
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10T09:01:35+00:00",
+ "resumen": "Temas que dominan hoy: conflicto militar / invasión / ataque entre estados (intensidad 3/3); banco central sube tipos o endurece el tono (por sorpresa) (intensidad 2/3); guerra comercial / aranceles / sanciones (intensidad 2/3); shock de oferta de petróleo / energía (intensidad 1/3). Sigue con tu plan de inversión habitual. No hace falta hacer nada. (Resumen automático sin IA.)",
+ "riesgos_a_vigilar": [],
+ "tono_global": null,
+ "ia": "ninguna",
+ "eventos": [
+  {
+   "tipo": "conflicto_militar",
+   "nombre": "Conflicto militar / invasión / ataque entre estados",
+   "intensidad": 3,
+   "titulares": 44,
+   "ejemplos": [
+    {
+     "titulo": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+     "fuente": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+     "fuente": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "titulo": "The 2026 War on the Rocks Holiday Reading List",
+     "fuente": "War on the Rocks",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Zc2M4YktTMzNUQm5obEQ5STBhSEE1aXRPeXZfS3Vpd0w3Z0NEWVczRDMzMjYzSHdxLURSN2Z4SmVENFh6cHZPcE9XM2RDekRrZkpzWWtPTm1kMjZuZ0xScUhiVEQzbW1XVzllSXRqVlNlRkRZd1FnMHhQVW9OZw?oc=5"
+    },
+    {
+     "titulo": "North Korea launches possible ballistic missile, Japan’s military says",
+     "fuente": "Stars and Stripes",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSS1kazlXNmdLMGVETm5kRmhVOU1DZktmU2JsYmZyVUNiYXFLQUxrSXMzV3kwNzhlMjN5Q3ZxcDhPdEZVQlBtNldPYkdhUjRQaHNPTWVWWnJzU0hiQS1wN2MyRFA0aHJ5a3RKVkppVWx5eFl4SFRiNUVSTTRBZlZUTXhNZFZoSmVIaHdoYkR3YmJLeHVKelhteExrQ0Y1S0NxcmpkbjY0SGpkZjQ?oc=5"
+    },
+    {
+     "titulo": "Putin to hold annual press conference with Ukraine war among topics, Kremlin says",
+     "fuente": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDkwSXNlaUpseHBHN0dFTlBRUml1MWV1S2VVeDA3Q3A0MFd5Mk12bDhjMjUzMWlsbVJaM0dDVzYzcGdHSnlOdzVCT2std09LU002SjJ4dEJpUHg5Wmg5M2RGYjhzMnRMOW5fU3V3ald3aHpraVZwR095ZXV2R2E3N19PTjEtZUhURi0xUnZsY2c0RFNXS1UyMV9XWGxvZldnWEdKaHJKSGN0QdIBrwFBVV95cUxQT0VUQ2FXLThLZDZoNEVxdXV4MzdQemI0Y2h5cVJ0VlMwWW43MWRtZzZJQ21MV25JX2N1WTl1QXRfV0tmbzZIZjZmRVU2LWNTWkY2X3l0WnNIUVFMbVBLOFpSWjZ6TS1UNWZkUGxKdUlWWG4waUJiaTZNYmpEaU5ScU9IOXNPbEJZUnM1TjdrTDdmOUlJbmZ3M0NzQVJnVmxpTGdmcUNPN3BOaERxZGZ3?oc=5"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": null,
+   "impacto_tipico": {
+    "renta_variable": -1,
+    "renta_fija_calidad": 1,
+    "oro": 1,
+    "dolar": 1,
+    "petroleo": 1
+   },
+   "historia": {
+    "caida_media_sp500_pct": -4.5,
+    "caida_mediana_sp500_pct": -2.9,
+    "dias_hasta_suelo": 18,
+    "dias_recuperacion": 39,
+    "fuente": "LPL Research (26 eventos geopolíticos desde 1941); Deutsche Bank (mediana -6.1%)"
+   },
+   "matices": [
+    "La magnitud del evento rara vez predice la magnitud del impacto en bolsa.",
+    "Si el conflicto afecta al suministro de energía, tratar también como shock_petroleo.",
+    "Bolsas emergentes del país implicado caen mucho más que las desarrolladas."
+   ]
+  },
+  {
+   "tipo": "banco_central_endurece",
+   "nombre": "Banco central sube tipos o endurece el tono (por sorpresa)",
+   "intensidad": 2,
+   "titulares": 11,
+   "ejemplos": [
+    {
+     "titulo": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+     "fuente": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYU4yU0RtclBSSWFpQmI0c3FGTU9DMTBYQ1NiUS15UWNKS2pSZlZKTWxSX1oxSDdDS2NiU0FSc1BkREVZVVFuMHZKSHcwbEZjb3JDYTl6WDRQMl9IeVYzaURtS21TLWw4aWZBM29sRW0td05tMFd4TldxUjE5MXk0b2h1d29udDBETWdObFV5ZjZCVllvRzR0aGpTQWhwWnI2UGVTOVlrRTlRLVQzdkhzanpBenhoLWtCckJWMU5DS05yZzJT?oc=5"
+    },
+    {
+     "titulo": "El Ibex, pendiente del IPC de EEUU y de Huang tras la subida de tipos de la Fed",
+     "fuente": "Bolsamania",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGpTLUJDZGhqcVFYM0VNcktqTk1mSUlDZmlSaWFwcU5hd05hdlZfQzM5VFp1S3lEUXk3bno0d2IwM0pMYkVPano2ZFdFN3o3cnFLODd5TWtveVA4VnF3ZmhTVVlrYzhzRHMzeUl4ZS1TelJNaXlJQVFLTDFSaktDTk1qdEtuaDdqenhKc2xHYWRMa1hTUDBtc3NQYTF0RTJMM2fSAacBQVVfeXFMUEZOaWw1ZVBCbnl5VXR3bXJRMWJUclBPSFN0TWhta1lBRG1OWnhpai11VGNINUZVMjJIUWE0U1RMaUZWOEhuc2dfTy04Z21lMXBGdkJMemxxV2FMN3hwXzZSb3RYWFJHOUxZV1VSWFhzX1U2Z0Z2QlVSdGp4X2RFTzE5QTc5VmswTFRHbmdDQnFYVlZLQlFITk1JU0Q0QzlTSmJqR05SZUk?oc=5"
+    },
+    {
+     "titulo": "Las Bolsas europeas apuntan a caídas en plena resaca por la subida de tipos en EE UU",
+     "fuente": "Cinco Días",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMlZsZ2FFSG95ODhKY216NWg5TUl0ZnJ3dU1MTl9VVmZiT0RDNnRWdXFnSFF2TlNiMVFIbTlOTjhHU0FBb2RGdFhPMVg2bGVsWFp1ZWt6T1lfMlAxQU9JV1kwWTJBU2pzaUlZLUIzOVBjNzZIYnVBY0dnV1lubjM2UGlpYkFFaXNNX0ZlTFR0R0nSAaQBQVVfeXFMTVhjU3o2WlJZVUQ1eWhQd3NYamVIejV2T1Noc2cwOF9CT0tnRG9KT0V2TDZEUXNWdVhsWW9IN0lGWDI5d2FjSXhtU0NQODNGMHFiQ1JyMEJock1KNUdjWnlrb3NDd1FlRC1NZTBpUTdwMWsyb2FSOFphTmQxaG1GLUpiekswVG5SQVE1VEYya210ZVJJenJpUDZmcHR4TTYzQmp2ZWw?oc=5"
+    },
+    {
+     "titulo": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+     "fuente": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5"
+    },
+    {
+     "titulo": "Trump lashes out at Fed after US interest rate hike",
+     "fuente": "Deutsche Welle",
+     "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": null,
+   "impacto_tipico": {
+    "renta_variable": -1,
+    "renta_fija_calidad": -1,
+    "oro": -1,
+    "dolar": 1,
+    "petroleo": 0
+   },
+   "historia": null,
+   "matices": [
+    "Lo que mueve el mercado es la SORPRESA frente a lo descontado, no la decisión en sí.",
+    "Una subida ya esperada suele tener impacto pequeño."
+   ]
+  },
+  {
+   "tipo": "aranceles_sanciones",
+   "nombre": "Guerra comercial / aranceles / sanciones",
+   "intensidad": 2,
+   "titulares": 7,
+   "ejemplos": [
+    {
+     "titulo": "Seoul’s foreign minister nominee endorses flexible North Korea sanctions relief",
+     "fuente": "NK News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYnNnTlY1UlRRYmtlZHR3QUlGdUZCeW1JdFFrLXJybE1WeVpNT0x6Q19tMEtfc0dYNmZlQ0Z3WExhSzVCdDhTckktZTdwMlBJdF82T2xHOTFNMWJ6ck43SXNQQmNDUnJ0RUhQVXBNNl9QMUt1UDFJd2tudERjQW1iZmltVUl4TVJTY0pVUzBZTFYwV2xHdHVwaE1RbG8yVlpvaTBNdzhzczBCamZRTTNV?oc=5"
+    },
+    {
+     "titulo": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+     "fuente": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss"
+    },
+    {
+     "titulo": "Ann Arbor Small Business Index 2026: local business owners weigh in on construction, city support and tariffs",
+     "fuente": "The Michigan Daily",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGhoNTZsdWZkMzB2bm1iNWpyVGJXTjJqbFo1bWo1YnlJWHNiNk1LNXFsa1RsQ1YyY2dTMmhNb1FfNGt6NGdJZEpwazcwTXhueDViZ2J2NHBjYkM2Tmw2TjgxM0JLRTV0MUYzTmxndUhXMmZCdjljTmlTaW1ibzh6NFR0YU1rcFRVYnpJY3VfTUQ3dzRHeVExMkVsQ0pWYTJaUTZ2ZmF6eHhfaWh1Z3dyU0d4bTU1Zldfc3RucFRQeHp3c0w4MzhXSHRLcjF5ckYtRVNpVjRYcF9RNC1DRU5hcFlCWldjLWs?oc=5"
+    },
+    {
+     "titulo": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+     "fuente": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5"
+    },
+    {
+     "titulo": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+     "fuente": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": null,
+   "impacto_tipico": {
+    "renta_variable": -1,
+    "renta_fija_calidad": 1,
+    "oro": 1,
+    "dolar": 0,
+    "petroleo": -1
+   },
+   "historia": {
+    "nota": "Abril 2025: el S&P 500 cayó ~12% en 4 días tras los aranceles del 2 de abril, subió un 9.5% en un día al anunciarse la pausa y superó máximos en menos de 20 semanas. El rebote se debió sobre todo a la marcha atrás de la política, no a que el shock fuera inocuo.",
+    "fuente": "AP; BIS Quarterly Review (sept. 2025)"
+   },
+   "matices": [
+    {
+     "Mercado muy sensible a titulares de \"pausa\" o \"acuerdo\"": "movimientos bruscos en ambos sentidos."
+    },
+    {
+     "No vender en el pánico inicial": "el riesgo de perderse el rebote es alto."
+    }
+   ]
+  },
+  {
+   "tipo": "shock_petroleo",
+   "nombre": "Shock de oferta de petróleo / energía",
+   "intensidad": 1,
+   "titulares": 2,
+   "ejemplos": [
+    {
+     "titulo": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz",
+     "fuente": "https://houseofsaud.com/",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5"
+    },
+    {
+     "titulo": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+     "fuente": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": null,
+   "impacto_tipico": {
+    "renta_variable": -1,
+    "renta_fija_calidad": 0,
+    "oro": 1,
+    "dolar": 1,
+    "petroleo": 2
+   },
+   "historia": {
+    "nota": "La mayoría de shocks de materias primas no hundieron la bolsa; la excepción fue 1973 (embargo + inflación ya alta + Fed subiendo tipos en plena recesión): la bolsa quedó un 30% por debajo de los bonos en 12 meses. 1990 (Kuwait): +75% en el crudo en 2 meses y recesión.",
+    "fuente": "T. Rowe Price (7 shocks desde 1972); Advisor Perspectives (2026)"
+   },
+   "matices": [
+    "Peligroso si el Brent sube >30% en 3 meses Y la inflación ya es alta.",
+    "Europa es más vulnerable que EE. UU. (importador neto de energía)."
+   ]
+  },
+  {
+   "tipo": "terrorismo",
+   "nombre": "Atentado terrorista de gran escala",
+   "intensidad": 1,
+   "titulares": 2,
+   "ejemplos": [
+    {
+     "titulo": "Colombia president says he was targeted by drone strike",
+     "fuente": "Deutsche Welle",
+     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "titulo": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
+     "fuente": "El País Internacional",
+     "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": null,
+   "impacto_tipico": {
+    "renta_variable": -1,
+    "renta_fija_calidad": 1,
+    "oro": 1,
+    "dolar": 0,
+    "petroleo": 0
+   },
+   "historia": {
+    "nota": "El 11-S cerró la bolsa 4 días y cayó ~11.6%; recuperó en ~1 mes. La mayoría tienen impacto de días.",
+    "fuente": "LPL Research"
+   },
+   "matices": []
+  },
+  {
+   "tipo": "desescalada_acuerdo",
+   "nombre": "Desescalada / alto el fuego / acuerdo comercial",
+   "intensidad": 1,
+   "titulares": 2,
+   "ejemplos": [
+    {
+     "titulo": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+     "fuente": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss"
+    },
+    {
+     "titulo": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+     "fuente": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": null,
+   "impacto_tipico": {
+    "renta_variable": 1,
+    "renta_fija_calidad": 0,
+    "oro": -1,
+    "dolar": -1,
+    "petroleo": -1
+   },
+   "historia": null,
+   "matices": [
+    "Suele provocar rebotes rápidos; perseguirlos después de subir mucho no tiene ventaja."
+   ]
+  },
+  {
+   "tipo": "elecciones_politica",
+   "nombre": "Elecciones / incertidumbre política relevante",
+   "intensidad": 1,
+   "titulares": 2,
+   "ejemplos": [
+    {
+     "titulo": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+     "fuente": "Deutsche Welle",
+     "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "titulo": "AfD toma impulso en los ‘länder’ para intentar alcanzar el Gobierno federal en Berlín",
+     "fuente": "El País Internacional",
+     "url": "https://elpais.com/internacional/2026-12-09/la-ultraderecha-afd-toma-impulso-en-los-lander-para-intentar-alcanzar-el-gobierno-federal-en-berlin.html"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": null,
+   "impacto_tipico": {
+    "renta_variable": 0,
+    "renta_fija_calidad": 0,
+    "oro": 0,
+    "dolar": 0,
+    "petroleo": 0
+   },
+   "historia": {
+    "nota": "Los años de midterms en EE. UU. son históricamente los más volátiles del ciclo presidencial, pero el mercado suele subir en los 12 meses siguientes a la cita. El partido ganador no predice la rentabilidad.",
+    "fuente": "LPL Research; Fidelity; BlackRock (2026)"
+   },
+   "matices": []
+  }
+ ],
+ "decision": {
+  "metricas": {
+   "proxy": "VWCE",
+   "caida_52s": -4.26,
+   "sobre_mm200": true,
+   "pendiente_mm200": 1.1,
+   "sesiones_bajo_mm200": 0,
+   "var_1m": -0.87,
+   "vix": 22.0,
+   "vstoxx": null,
+   "brent_3m": -16.88,
+   "oro_1m": -5.96,
+   "sahm": -0.03,
+   "curva_10a3m": 0.54,
+   "curva_min_24m": -0.27,
+   "high_yield": 3.6,
+   "ipc_eeuu": 4.08,
+   "ipca_euro": 1.9,
+   "tipo_bce": 2.5,
+   "gpr": 167.1,
+   "gpr_media_1a": 176.26
+  },
+  "regimen": {
+   "principal": "inflacion_alta",
+   "recesion_probable": false,
+   "inflacion_alta": true,
+   "motivos": [
+    "Inflación de EE. UU. en 4.08% interanual.",
+    "Los bancos centrales están endureciendo el tono."
+   ]
+  },
+  "puntuacion": 5.5,
+  "factores": [
+   {
+    "factor": "Caída desde máximos (52 semanas)",
+    "valor": "-4.3%",
+    "puntos": 3.0
+   },
+   {
+    "factor": "Miedo en el mercado (VIX/VSTOXX)",
+    "valor": "22.0",
+    "puntos": 2.5
+   }
+  ],
+  "postura": "mantener_plan",
+  "multiplicador_extra": 0,
+  "tramos": 3,
+  "tendencia_bajista": false,
+  "avisos": [],
+  "texto_postura": "Sigue con tu plan de inversión habitual. No hace falta hacer nada.",
+  "confianza": "media"
+ },
+ "ideas": {
+  "limites": {
+   "umbral_senal": 3,
+   "max_idea_pct": 5,
+   "max_total_pct": 10,
+   "stop_pct": -10,
+   "revisar_semanas": 6,
+   "tarde_1m_pct": 15,
+   "comparar_con": "VWCE"
+  },
+  "lista": [
+   {
+    "id": "DFEN",
+    "tema": "Defensa",
+    "clase": "defensa",
+    "nombre": "VanEck Defense UCITS ETF (Acc)",
+    "isin": "IE000YYE6WK5",
+    "yahoo": "DFEN.DE",
+    "moneda": "EUR",
+    "ter": 0.55,
+    "riesgo": "Sector muy concentrado (pocas empresas) que ya subió mucho desde 2022: un acuerdo de paz o recortes de gasto pueden tumbarlo un 20-30 %.",
+    "senal": 6,
+    "motivos": [
+     {
+      "evento": "Conflicto militar / invasión / ataque entre estados",
+      "tipo": "conflicto_militar",
+      "intensidad": 3,
+      "impacto": 2,
+      "aporte": 6
+     },
+     {
+      "evento": "Atentado terrorista de gran escala",
+      "tipo": "terrorismo",
+      "intensidad": 1,
+      "impacto": 1,
+      "aporte": 1
+     },
+     {
+      "evento": "Desescalada / alto el fuego / acuerdo comercial",
+      "tipo": "desescalada_acuerdo",
+      "intensidad": 1,
+      "impacto": -1,
+      "aporte": -1
+     }
+    ],
+    "precio": {
+     "fecha": "2026-12-10",
+     "ultimo": 54.69,
+     "var_1m": 7.3826787728314525,
+     "var_3m": 7.067338814110147,
+     "mm50": 50.7547,
+     "sobre_mm50": true,
+     "caida_max_52s": -14.666871974252672
+    },
+    "estado": "activa",
+    "explicacion": "Las noticias van a favor y el precio lo confirma (sobre su media de 50 sesiones y sin haber subido ya en exceso)."
+   },
+   {
+    "id": "EUNH",
+    "tema": "Bonos de gobiernos del euro (refugio)",
+    "clase": "renta_fija_calidad",
+    "nombre": "iShares Core Euro Government Bond UCITS ETF (Dist)",
+    "isin": "IE00B4WXJJ64",
+    "yahoo": "EUNH.DE",
+    "moneda": "EUR",
+    "ter": 0.07,
+    "riesgo": "Riesgo bajo, pero pierden valor si los tipos suben (como en 2022).",
+    "senal": 4,
+    "motivos": [
+     {
+      "evento": "Conflicto militar / invasión / ataque entre estados",
+      "tipo": "conflicto_militar",
+      "intensidad": 3,
+      "impacto": 1,
+      "aporte": 3
+     },
+     {
+      "evento": "Banco central sube tipos o endurece el tono (por sorpresa)",
+      "tipo": "banco_central_endurece",
+      "intensidad": 2,
+      "impacto": -1,
+      "aporte": -2
+     },
+     {
+      "evento": "Guerra comercial / aranceles / sanciones",
+      "tipo": "aranceles_sanciones",
+      "intensidad": 2,
+      "impacto": 1,
+      "aporte": 2
+     },
+     {
+      "evento": "Atentado terrorista de gran escala",
+      "tipo": "terrorismo",
+      "intensidad": 1,
+      "impacto": 1,
+      "aporte": 1
+     }
+    ],
+    "precio": {
+     "fecha": "2026-12-10",
+     "ultimo": 107.465,
+     "var_1m": 1.5113573951798687,
+     "var_3m": 2.1190627781682236,
+     "mm50": 105.5623,
+     "sobre_mm50": true,
+     "caida_max_52s": -2.3743456230383986
+    },
+    "estado": "activa",
+    "explicacion": "Las noticias van a favor y el precio lo confirma (sobre su media de 50 sesiones y sin haber subido ya en exceso)."
+   },
+   {
+    "id": "XDW0",
+    "tema": "Energía (petroleras)",
+    "clase": "energia",
+    "nombre": "Xtrackers MSCI World Energy UCITS ETF (Acc)",
+    "isin": "IE00BM67HM91",
+    "yahoo": "XDW0.DE",
+    "moneda": "EUR",
+    "ter": 0.25,
+    "riesgo": "Depende del precio del petróleo y del gas; cae con fuerza en desescaladas y recesiones.",
+    "senal": 4,
+    "motivos": [
+     {
+      "evento": "Conflicto militar / invasión / ataque entre estados",
+      "tipo": "conflicto_militar",
+      "intensidad": 3,
+      "impacto": 1,
+      "aporte": 3
+     },
+     {
+      "evento": "Shock de oferta de petróleo / energía",
+      "tipo": "shock_petroleo",
+      "intensidad": 1,
+      "impacto": 2,
+      "aporte": 2
+     },
+     {
+      "evento": "Desescalada / alto el fuego / acuerdo comercial",
+      "tipo": "desescalada_acuerdo",
+      "intensidad": 1,
+      "impacto": -1,
+      "aporte": -1
+     }
+    ],
+    "precio": {
+     "fecha": "2026-12-10",
+     "ultimo": 69.71,
+     "var_1m": 3.6425763758970664,
+     "var_3m": 3.5655944331147715,
+     "mm50": 70.0876,
+     "sobre_mm50": false,
+     "caida_max_52s": -7.497348036250962
+    },
+    "estado": "vigilar",
+    "explicacion": "Las noticias van a favor, pero el precio va en contra (está por debajo de su media de 50 sesiones). Espera a que el precio lo confirme."
+   },
+   {
+    "id": "8PSG",
+    "tema": "Oro",
+    "clase": "oro",
+    "nombre": "Invesco Physical Gold ETC",
+    "isin": "IE00B579F325",
+    "yahoo": "8PSG.DE",
+    "moneda": "EUR",
+    "ter": 0.12,
+    "riesgo": "Puede pasar años sin subir; reacciona a tipos de interés reales y al dólar, no solo a las guerras.",
+    "senal": 4,
+    "motivos": [
+     {
+      "evento": "Conflicto militar / invasión / ataque entre estados",
+      "tipo": "conflicto_militar",
+      "intensidad": 3,
+      "impacto": 1,
+      "aporte": 3
+     },
+     {
+      "evento": "Banco central sube tipos o endurece el tono (por sorpresa)",
+      "tipo": "banco_central_endurece",
+      "intensidad": 2,
+      "impacto": -1,
+      "aporte": -2
+     },
+     {
+      "evento": "Guerra comercial / aranceles / sanciones",
+      "tipo": "aranceles_sanciones",
+      "intensidad": 2,
+      "impacto": 1,
+      "aporte": 2
+     },
+     {
+      "evento": "Shock de oferta de petróleo / energía",
+      "tipo": "shock_petroleo",
+      "intensidad": 1,
+      "impacto": 1,
+      "aporte": 1
+     }
+    ],
+    "precio": {
+     "fecha": "2026-12-10",
+     "ultimo": 334.6,
+     "var_1m": -3.5901548846678955,
+     "var_3m": -7.451458152537748,
+     "mm50": 340.8812,
+     "sobre_mm50": false,
+     "caida_max_52s": -23.193463673547388
+    },
+    "estado": "vigilar",
+    "explicacion": "Las noticias van a favor, pero el precio va en contra (está por debajo de su media de 50 sesiones). Espera a que el precio lo confirme."
+   },
+   {
+    "id": "OOEA",
+    "tema": "Petróleo (Brent)",
+    "clase": "petroleo",
+    "nombre": "WisdomTree Brent Crude Oil (ETC)",
+    "isin": "JE00B78CGV99",
+    "yahoo": "BRNT.L",
+    "moneda": "USD",
+    "ter": 0.49,
+    "riesgo": "Muy volátil: puede moverse ±30 % en pocas semanas, y tras los picos por guerras suele devolver la subida (1990-91, 2022, 2025). Es un ETC sintético sobre futuros: si la curva está en contango pierde algo cada mes aunque el Brent no baje. No es UCITS.",
+    "senal": 2,
+    "motivos": [
+     {
+      "evento": "Conflicto militar / invasión / ataque entre estados",
+      "tipo": "conflicto_militar",
+      "intensidad": 3,
+      "impacto": 1,
+      "aporte": 3
+     },
+     {
+      "evento": "Guerra comercial / aranceles / sanciones",
+      "tipo": "aranceles_sanciones",
+      "intensidad": 2,
+      "impacto": -1,
+      "aporte": -2
+     },
+     {
+      "evento": "Shock de oferta de petróleo / energía",
+      "tipo": "shock_petroleo",
+      "intensidad": 1,
+      "impacto": 2,
+      "aporte": 2
+     },
+     {
+      "evento": "Desescalada / alto el fuego / acuerdo comercial",
+      "tipo": "desescalada_acuerdo",
+      "intensidad": 1,
+      "impacto": -1,
+      "aporte": -1
+     }
+    ],
+    "precio": {
+     "fecha": "2026-12-10",
+     "ultimo": 94.44,
+     "var_1m": 0.30802008584953633,
+     "var_3m": -4.68308367369662,
+     "mm50": 101.1009,
+     "sobre_mm50": false,
+     "caida_max_52s": -18.796216712585167
+    },
+    "estado": "sin_senal",
+    "explicacion": "Las noticias de hoy no apuntan con fuerza a este tema."
+   }
+  ]
+ },
+ "gdelt": {},
+ "activos": {
+  "VWCE": {
+   "fecha": "2026-12-10",
+   "ultimo": 166.16,
+   "var_1d": 0.07,
+   "var_1m": -0.87,
+   "var_3m": 0.54,
+   "var_1a": 14.81,
+   "caida_max_52s": -4.26,
+   "mm200": 162.24,
+   "sobre_mm200": true,
+   "pendiente_mm200": 1.1,
+   "vol_1m": 26.66,
+   "nombre": "Vanguard FTSE All-World UCITS ETF (Acc)",
+   "isin": "IE00BK5BQT80",
+   "yahoo": "VWCE.DE",
+   "moneda": "EUR"
+  },
+  "EUNL": {
+   "fecha": "2026-12-10",
+   "ultimo": 127.595,
+   "var_1d": 0.0,
+   "var_1m": -0.82,
+   "var_3m": 1.71,
+   "var_1a": 14.55,
+   "caida_max_52s": -3.52,
+   "mm200": 123.56,
+   "sobre_mm200": true,
+   "pendiente_mm200": 1.21,
+   "vol_1m": 24.94,
+   "nombre": "iShares Core MSCI World UCITS ETF (Acc)",
+   "isin": "IE00B4L5Y983",
+   "yahoo": "EUNL.DE",
+   "moneda": "EUR"
+  },
+  "IS3N": {
+   "fecha": "2026-12-10",
+   "ultimo": 44.13,
+   "var_1d": 0.53,
+   "var_1m": -0.95,
+   "var_3m": -7.12,
+   "var_1a": 16.0,
+   "caida_max_52s": -12.93,
+   "mm200": 45.7,
+   "sobre_mm200": false,
+   "pendiente_mm200": 0.35,
+   "vol_1m": 45.28,
+   "nombre": "iShares Core MSCI EM IMI UCITS ETF (Acc)",
+   "isin": "IE00BKM4GZ66",
+   "yahoo": "IS3N.DE",
+   "moneda": "EUR"
+  },
+  "SXR8": {
+   "fecha": "2026-12-10",
+   "ultimo": 716.88,
+   "var_1d": 0.0,
+   "var_1m": -1.26,
+   "var_3m": 1.57,
+   "var_1a": 13.82,
+   "caida_max_52s": -5.01,
+   "mm200": 695.8,
+   "sobre_mm200": true,
+   "pendiente_mm200": 1.4,
+   "vol_1m": 27.45,
+   "nombre": "iShares Core S&P 500 UCITS ETF (Acc)",
+   "isin": "IE00B5BMR087",
+   "yahoo": "SXR8.DE",
+   "moneda": "EUR"
+  },
+  "EUNH": {
+   "fecha": "2026-12-10",
+   "ultimo": 107.465,
+   "var_1d": 0.01,
+   "var_1m": 1.51,
+   "var_3m": 2.12,
+   "var_1a": 0.05,
+   "caida_max_52s": -2.37,
+   "mm200": 106.88,
+   "sobre_mm200": true,
+   "pendiente_mm200": -0.26,
+   "vol_1m": 4.09,
+   "nombre": "iShares Core Euro Government Bond UCITS ETF (Dist)",
+   "isin": "IE00B4WXJJ64",
+   "yahoo": "EUNH.DE",
+   "moneda": "EUR"
+  },
+  "EUNA": {
+   "fecha": "2026-12-10",
+   "ultimo": 4.9097,
+   "var_1d": 0.18,
+   "var_1m": 0.7,
+   "var_3m": 1.32,
+   "var_1a": -0.17,
+   "caida_max_52s": -1.86,
+   "mm200": 4.89,
+   "sobre_mm200": true,
+   "pendiente_mm200": -0.18,
+   "vol_1m": 3.13,
+   "nombre": "iShares Core Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+   "isin": "IE00BDBRDM35",
+   "yahoo": "EUNA.DE",
+   "moneda": "EUR"
+  },
+  "XEON": {
+   "fecha": "2026-12-10",
+   "ultimo": 151.066,
+   "var_1d": 0.02,
+   "var_1m": 0.22,
+   "var_3m": 0.61,
+   "var_1a": 2.15,
+   "caida_max_52s": 0.0,
+   "mm200": 149.74,
+   "sobre_mm200": true,
+   "pendiente_mm200": 0.17,
+   "vol_1m": 0.16,
+   "nombre": "Xtrackers II EUR Overnight Rate Swap UCITS ETF (Acc)",
+   "isin": "LU0290358497",
+   "yahoo": "XEON.DE",
+   "moneda": "EUR"
+  },
+  "8PSG": {
+   "fecha": "2026-12-10",
+   "ultimo": 334.6,
+   "var_1d": 0.18,
+   "var_1m": -3.59,
+   "var_3m": -7.45,
+   "var_1a": -3.61,
+   "caida_max_52s": -23.19,
+   "mm200": 363.05,
+   "sobre_mm200": false,
+   "pendiente_mm200": -2.2,
+   "vol_1m": 35.16,
+   "nombre": "Invesco Physical Gold ETC",
+   "isin": "IE00B579F325",
+   "yahoo": "8PSG.DE",
+   "moneda": "EUR"
+  },
+  "4GLD": {
+   "fecha": "2026-12-10",
+   "ultimo": 111.89,
+   "var_1d": 0.14,
+   "var_1m": -3.59,
+   "var_3m": -7.43,
+   "var_1a": -3.51,
+   "caida_max_52s": -23.09,
+   "mm200": 121.35,
+   "sobre_mm200": false,
+   "pendiente_mm200": -2.19,
+   "vol_1m": 35.11,
+   "nombre": "Xetra-Gold",
+   "isin": "DE000A0S9GB0",
+   "yahoo": "4GLD.DE",
+   "moneda": "EUR"
+  },
+  "OOEA": {
+   "fecha": "2026-12-10",
+   "ultimo": 94.44,
+   "var_1d": 0.3,
+   "var_1m": 0.31,
+   "var_3m": -4.68,
+   "var_1a": 101.47,
+   "caida_max_52s": -18.8,
+   "mm200": 86.62,
+   "sobre_mm200": true,
+   "pendiente_mm200": 5.03,
+   "vol_1m": 29.2,
+   "nombre": "WisdomTree Brent Crude Oil (ETC)",
+   "isin": "JE00B78CGV99",
+   "yahoo": "BRNT.L",
+   "moneda": "USD"
+  },
+  "DFEN": {
+   "fecha": "2026-12-10",
+   "ultimo": 54.69,
+   "var_1d": 2.15,
+   "var_1m": 7.38,
+   "var_3m": 7.07,
+   "var_1a": 6.21,
+   "caida_max_52s": -14.67,
+   "mm200": 54.01,
+   "sobre_mm200": true,
+   "pendiente_mm200": -1.5,
+   "vol_1m": 31.2,
+   "nombre": "VanEck Defense UCITS ETF (Acc)",
+   "isin": "IE000YYE6WK5",
+   "yahoo": "DFEN.DE",
+   "moneda": "EUR"
+  },
+  "XDW0": {
+   "fecha": "2026-12-10",
+   "ultimo": 69.71,
+   "var_1d": 0.42,
+   "var_1m": 3.64,
+   "var_3m": 3.57,
+   "var_1a": 47.49,
+   "caida_max_52s": -7.5,
+   "mm200": 64.05,
+   "sobre_mm200": true,
+   "pendiente_mm200": 2.28,
+   "vol_1m": 18.97,
+   "nombre": "Xtrackers MSCI World Energy UCITS ETF (Acc)",
+   "isin": "IE00BM67HM91",
+   "yahoo": "XDW0.DE",
+   "moneda": "EUR"
+  },
+  "SP500": {
+   "fecha": "2026-12-09",
+   "ultimo": 7258.0698,
+   "var_1d": 0.0,
+   "var_1m": -1.18,
+   "var_3m": -1.18,
+   "var_1a": 5.51,
+   "caida_max_52s": -5.57,
+   "mm200": null,
+   "sobre_mm200": null,
+   "pendiente_mm200": null,
+   "vol_1m": 78.5,
+   "nombre": "S&P 500",
+   "isin": null,
+   "yahoo": "^GSPC",
+   "moneda": "USD"
+  },
+  "STOXX50": {
+   "fecha": "2026-12-10",
+   "ultimo": 6168.02,
+   "var_1d": -0.68,
+   "var_1m": -2.53,
+   "var_3m": -1.61,
+   "var_1a": 8.06,
+   "caida_max_52s": -5.85,
+   "mm200": 6132.98,
+   "sobre_mm200": true,
+   "pendiente_mm200": 0.16,
+   "vol_1m": 19.6,
+   "nombre": "Euro Stoxx 50",
+   "isin": null,
+   "yahoo": "^STOXX50E",
+   "moneda": null
+  },
+  "IBEX": {
+   "fecha": "2026-12-10",
+   "ultimo": 19372.1992,
+   "var_1d": -0.49,
+   "var_1m": -2.83,
+   "var_3m": -1.46,
+   "var_1a": 15.57,
+   "caida_max_52s": -4.16,
+   "mm200": 18890.84,
+   "sobre_mm200": true,
+   "pendiente_mm200": 0.69,
+   "vol_1m": 17.41,
+   "nombre": "IBEX 35",
+   "isin": null,
+   "yahoo": "^IBEX",
+   "moneda": "EUR"
+  },
+  "VIX": {
+   "fecha": "2026-12-10",
+   "ultimo": 22.0,
+   "var_1d": 6.13,
+   "var_1m": 0.18,
+   "var_3m": 34.64,
+   "var_1a": 47.16,
+   "caida_max_52s": -12.87,
+   "mm200": 18.47,
+   "sobre_mm200": true,
+   "pendiente_mm200": -7.42,
+   "vol_1m": 223.32,
+   "nombre": "VIX (volatilidad implícita S&P 500)",
+   "isin": null,
+   "yahoo": "^VIX",
+   "moneda": "USD"
+  },
+  "BRENT": {
+   "fecha": "2026-12-10",
+   "ultimo": 89.46,
+   "var_1d": -0.27,
+   "var_1m": -2.22,
+   "var_3m": -16.88,
+   "var_1a": 43.8,
+   "caida_max_52s": -24.41,
+   "mm200": 96.08,
+   "sobre_mm200": false,
+   "pendiente_mm200": 2.5,
+   "vol_1m": 29.69,
+   "nombre": "Petróleo Brent (USD)",
+   "isin": null,
+   "yahoo": "BZ=F",
+   "moneda": "USD"
+  },
+  "ORO": {
+   "fecha": "2026-12-10",
+   "ultimo": 3790.2,
+   "var_1d": -0.31,
+   "var_1m": -5.96,
+   "var_3m": -14.0,
+   "var_1a": -10.28,
+   "caida_max_52s": -28.73,
+   "mm200": 4356.1,
+   "sobre_mm200": false,
+   "pendiente_mm200": -2.91,
+   "vol_1m": 31.36,
+   "nombre": "Oro (USD/oz)",
+   "isin": null,
+   "yahoo": "GC=F",
+   "moneda": "USD"
+  },
+  "US10Y": {
+   "fecha": "2026-12-09",
+   "ultimo": 4.937,
+   "var_1d": -1.34,
+   "var_1m": 1.5,
+   "var_3m": 2.07,
+   "var_1a": 17.94,
+   "caida_max_52s": -7.04,
+   "mm200": 4.66,
+   "sobre_mm200": true,
+   "pendiente_mm200": 1.86,
+   "vol_1m": 20.57,
+   "nombre": "Bono EE. UU. 10 años (%)",
+   "isin": null,
+   "yahoo": "^TNX",
+   "moneda": "USD"
+  },
+  "EURUSD": {
+   "fecha": "2026-12-10",
+   "ultimo": 1.0854,
+   "var_1d": -0.11,
+   "var_1m": -3.28,
+   "var_3m": -6.51,
+   "var_1a": -6.66,
+   "caida_max_52s": -9.68,
+   "mm200": 1.14,
+   "sobre_mm200": false,
+   "pendiente_mm200": -0.76,
+   "vol_1m": 4.48,
+   "nombre": "EUR/USD",
+   "isin": null,
+   "yahoo": "EURUSD=X",
+   "moneda": "USD"
+  }
+ },
+ "titulares": [
+  {
+   "titulo": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T07:27:46+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+   "id": "d022fd31f5ca"
+  },
+  {
+   "titulo": "Frank Elderson: Interview with Milano Finanza",
+   "fuente": "Banco Central Europeo",
+   "fuente_id": "bce",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "fecha": "2026-12-10T07:00:00+00:00",
+   "tipo": "banco_central",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "",
+   "id": "c5fd94dbef91"
+  },
+  {
+   "titulo": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T05:49:20+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+   "id": "6b58019a4357"
+  },
+  {
+   "titulo": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T03:59:52+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Huang's conduct has led to several investigations into Nvidia's operations.",
+   "id": "30acb0509c5d"
+  },
+  {
+   "titulo": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T03:04:24+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+   "id": "d08fa3393656"
+  },
+  {
+   "titulo": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T00:30:51+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
+   "id": "8a5a7731273b"
+  },
+  {
+   "titulo": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T00:28:17+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+   "id": "ff9ba51119f5"
+  },
+  {
+   "titulo": "Why this super El Niño is raising new questions about our changing climate",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T00:27:23+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+   "id": "8f1d4e9296f1"
+  },
+  {
+   "titulo": "What can Germany's far-right AfD do with its new power in east?",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T00:26:50+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+   "id": "c40bff7ecb9c"
+  },
+  {
+   "titulo": "Has Australia's under-16s social media ban worked, one year on?",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T23:09:13+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+   "id": "d42e2d41cc08"
+  },
+  {
+   "titulo": "Can $34,000 buy you a decent job in China? This family thought so",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T23:05:22+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+   "id": "c5688d48dd2e"
+  },
+  {
+   "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T21:02:37+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+   "id": "8417f1a73f00"
+  },
+  {
+   "titulo": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T19:29:10+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+   "id": "cc14063492aa"
+  },
+  {
+   "titulo": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T19:25:51+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+   "id": "6532648d3d27"
+  },
+  {
+   "titulo": "Federal Reserve issues FOMC statement",
+   "fuente": "Reserva Federal",
+   "fuente_id": "fed",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "fecha": "2026-12-09T19:00:00+00:00",
+   "tipo": "banco_central",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Federal Reserve issues FOMC statement",
+   "id": "1fd9dba15325"
+  },
+  {
+   "titulo": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "fuente": "Reserva Federal",
+   "fuente_id": "fed",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "fecha": "2026-12-09T19:00:00+00:00",
+   "tipo": "banco_central",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "id": "6f3438283ae5"
+  },
+  {
+   "titulo": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "fuente": "Banco Central Europeo",
+   "fuente_id": "bce",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "fecha": "2026-12-09T17:30:00+00:00",
+   "tipo": "banco_central",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "",
+   "id": "9543dddfaa29"
+  },
+  {
+   "titulo": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T16:55:04+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+   "id": "308c5f21b074"
+  },
+  {
+   "titulo": "Elephant grave offers rare glimpse into life of early humans",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T16:15:16+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+   "id": "2aaa15ac2443"
+  },
+  {
+   "titulo": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T15:45:58+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+   "id": "b609e7fc1c7e"
+  },
+  {
+   "titulo": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T14:14:29+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+   "id": "b3d5bfc0c1ea"
+  },
+  {
+   "titulo": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T13:41:24+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+   "id": "514e9e862985"
+  },
+  {
+   "titulo": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T13:08:04+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "id": "8658bbd698a4"
+  },
+  {
+   "titulo": "Iran in public shutdown over flu outbreak and gas shortages",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T12:49:43+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+   "id": "947b1d64b108"
+  },
+  {
+   "titulo": "They exposed alleged corruption, now two Nigerian journalists face prison",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T12:16:54+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+   "id": "88c458a02bf1"
+  },
+  {
+   "titulo": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T10:33:42+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+   "id": "4f66d1872545"
+  },
+  {
+   "titulo": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T09:31:05+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+   "id": "c9c20fa07989"
+  },
+  {
+   "titulo": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T02:54:35+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+   "id": "c1c7178b26a6"
+  },
+  {
+   "titulo": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-08T22:09:55+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+   "id": "3bbaedc142ac"
+  },
+  {
+   "titulo": "What AOC's Senate run could mean for her political future",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-08T21:24:03+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+   "id": "52a69a0bfdf5"
+  },
+  {
+   "titulo": "Bruce ATS Offers 1st Continuous Weekend US Equities Trading",
+   "fuente": "Markets Media",
+   "fuente_id": "gn_markets_en",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcHVrNWJRZHVWcXkyVnFpU2JPWlVwQWwyQzkzR19YZ01WQWZqU2NhVXVtQjlBaDh4dndoVzlfeVhZUmw0OHJBSWU2NkFWdUdOUzl3WmFKNWxSa0FRSmZheW9WejA1YW11TnpOQWxvLURNZHpIQ2x6RVdNa3d3RVlJZWI2OElpT1llejNKSDA0dWFlTVNkMlRCNEJNd3dXdWM?oc=5",
+   "fecha": "2026-12-10T08:54:36+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "ca29ab15121b"
+  },
+  {
+   "titulo": "Seoul’s foreign minister nominee endorses flexible North Korea sanctions relief",
+   "fuente": "NK News",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYnNnTlY1UlRRYmtlZHR3QUlGdUZCeW1JdFFrLXJybE1WeVpNT0x6Q19tMEtfc0dYNmZlQ0Z3WExhSzVCdDhTckktZTdwMlBJdF82T2xHOTFNMWJ6ck43SXNQQmNDUnJ0RUhQVXBNNl9QMUt1UDFJd2tudERjQW1iZmltVUl4TVJTY0pVUzBZTFYwV2xHdHVwaE1RbG8yVlpvaTBNdzhzczBCamZRTTNV?oc=5",
+   "fecha": "2026-12-10T08:46:25+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "e4cb41a58692"
+  },
+  {
+   "titulo": "La Fed enfría al Ibex 35 que cae hasta los 19.400 con el petróleo presionado a los mercados",
+   "fuente": "OkDiario",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcEw3YUdpN0JYSEtlN1F0Y1dYbGNRMDJVZkM5QUNlOUtReHRUcjczRW9nSzdwdW5rS2V3NmlKZERjYTlMdGxBLUdkQnlBcHhldjZzaXFpTDdMRmlrQk12ZThWTWpVNzZ5ZVpvTU1ReXFQejZxVXo0ZE5vU2MtcTk0dHk0ejhObW1XaV9MbERETWJFRl9qVHpUM2l1VVVNY2t6dE9jU3BiMkQ5Mi1QMGdxVDNCb3U4SU3SAbwBQVVfeXFMTXc5ZzFlelozNkk3RFVLWkxFUTFWTzQwZ0VYOS1hMEczamg2SnpUQUtoZGNfS1JBNmxQb2VpcUhQcE5MdUdxMFRkUFZwS0ptdkIwQ2hLUzR4TnVneXQwc0NMVXU3cER6ckVWNU9rZDgtZWpTV3BiT2JIVWdvamxKMTZQWWxMb1lFNUNyMGVNM01UVkpKdklUQzBtU09JdTBTOGNzQldPelZlNU0wX2E3c2lGd0dWaV9lM3Y3S0Q?oc=5",
+   "fecha": "2026-12-10T08:46:14+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "e2ffef1b3696"
+  },
+  {
+   "titulo": "Skip the Bottle of Wine — Bring This Staple They’ll Use for Months, and Guarantee an Invite Back",
+   "fuente": "Food & Wine",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pczY1VmZIY1h5d29WMmk1REo1cmVRZUoydGNTMXo2eTdGSFhvLVNPaF9TanBJREdBX2NEUnVvZzRoZUUyZFVBZkd1U0E1Zlg1WUxqZk03MTR4OElzZFRhd250ZzNTMXcydHRoNlpxUlk0MGhHcGZjTnFn?oc=5",
+   "fecha": "2026-12-10T08:45:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "74a71aa28223"
+  },
+  {
+   "titulo": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
+   "fuente": "El País Internacional",
+   "fuente_id": "elpais_int",
+   "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
+   "fecha": "2026-12-10T08:43:14+00:00",
+   "tipo": "geopolitica",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "La pequeña formación ha sido crucial para abrir las puertas del poder a AfD en Sajonia-Anhalt, el primer Gobierno de extrema derecha en el país desde 1945",
+   "id": "fbbab5644f79"
+  },
+  {
+   "titulo": "Dow Jones esquiva el golpe de la Fed gracias a Warsh",
+   "fuente": "Negocios.com",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMVpjR1VlU05XazlucW9RT2cxVVF6OFNjWWtLZmY1X2kzTjNhZkdFQTg1V2FRMmItN1haUWUyWUI4Szg4T1g4bldJNWxMYk5pZ2tMR01fVjRSbEhFZXZlaVB4NGJtNjVtNWlzdHluMk5Ob0VDYVl1TDdNUzQ0ak1oMWxiSWNZS1BQVVdmWW9KT2JTLVdRb1Y3YXh1RDV1aEU2VnFlMmp2ZTJzQ1Rab1Q3M1p6R3hhQ0RKQjU5cHFBSjJWWEZDQVFfa0NKUUZ0Zm_SAdQBQVVfeXFMTXFDN3RlVDMyTnFUUlFHZ2thanY0eUs2Y1ViLUJXT2VJYVUtQTlNakVCTXZMM3haZDgzNGlDcUlCTUpZZzh4eVFfYVpsS21jMVNrUGNBb0RaaXF0LXlUR3lkb2tPdUtVbVdBcDI3Q3R5elhBUnhOWU1oRF9lc3VtMnY4UHJPblFaTE9lYVJwNi11UWVld1h2Ujg5WTZCNHM4dHlHNzZfSkxnYzRGMWphbGY3M3dsOXlrc3gxRUtFXzZxcHBDWVhDbEMtU0lZQ1plOUxBbG4?oc=5",
+   "fecha": "2026-12-10T08:40:02+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "607560601a24"
+  },
+  {
+   "titulo": "La Fed sacude Wall Street mientras NVIDIA enfrenta críticas y Zelensky tensa la relación con EE.UU.",
+   "fuente": "Negocios.com",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNGU2NG1VSGh4OWZhTlo3alJmaVFWT2NISHZCamkxQWR4eU9MS01pVUIzZWpEQ0FnTkREUzJZOEJzMVdtOTZiX2xvU1llR1liX2lqa2VieWhUeXlzSy11R21WeTRyVHNsY1dsbV91S2dOUEZ6c1cwcnVVZ1dFdGtEV1FsOTY5VVp6X2Jlb3c5cEg1b0NUSlZvbzJ2eGtjM1V5LXF1QTRfQXgzalNfOXhiZU5ZWFd1OVdZMjN3YVF2YUdzeGNJOF9ZdWNjNDdPYjNMdTVTLW1BQkNCZEVMQjUw0gHkAUFVX3lxTE5EM2RLeEMzcW9Xak5KbTZnd1NSVUZDRENBLW90Zk1YVjVRREEzT0RqVzJjZ1hUakxUYlVKdGp2eDdzVDhNcTdHTlowTkx2U09ReFF3bmVyTDlFSGdvSTJjV2UxT2tVcFAtNm9nbl9HMlhjRUVLeldYVVZpMGJQck1aRzBCMzViTTJ3RnNYcl95b29yZjI5cjBJLVR3SlJFb0t2WDRVMXU5VDItZGltc1QtcFJyUDhSS212cmtEeWl0THZRT3lIVWxkdWRTV3FCNi1oNWQtWnpHRVJ5SVB0TUdfbVhjag?oc=5",
+   "fecha": "2026-12-10T08:39:14+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "ace035f2bf3a"
+  },
+  {
+   "titulo": "Las Bolsas europeas recortan posiciones en plena resaca de la Fed",
+   "fuente": "Cinco Días Mercados",
+   "fuente_id": "cincodias",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html",
+   "fecha": "2026-12-10T08:37:56+00:00",
+   "tipo": "mercados",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "Los futuros del Nasdaq descienden alrededor del 1% tras las novedades sobre Nvidia",
+   "id": "3a3d42733bea"
+  },
+  {
+   "titulo": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+   "fuente": "Bloomberg.com",
+   "fuente_id": "gn_markets_en",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+   "fecha": "2026-12-10T08:37:38+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "0f707c3f2aa0"
+  },
+  {
+   "titulo": "Germany news: Far-right state premier makes Berlin debut",
+   "fuente": "Deutsche Welle",
+   "fuente_id": "dw",
+   "url": "https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf",
+   "fecha": "2026-12-10T08:37:00+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "State premiers, including the new far-right leader of Saxony-Anhalt, are to meet today with the chancellor. And a survey shows that many young people in Germany feel unheard by politicians. DW has more.",
+   "id": "45f14519172f"
+  },
+  {
+   "titulo": "El IBEX 35 cae el 0,20 % tras la apertura tras la Fed y pendiente de la inflación y Nvidia",
+   "fuente": "El Periódico Extremadura",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFFLd2dXOGtiRHNSckhOcDJXdENvWWF2WEszSkpob0p5WjVkYTdlZXVlbkJGdUI3Z3JEUTZRY2h4UUpUQU9rZFlQeFNmVXVxUjhJMVZOUTkySWxFbGo2R0ZrdG5CMkJjUnZNTDBRVE1MUk1kbVhxaTJSTWhQbGVXc3R6WEMtZFNmc2ZnWkQwSWVQa1ZR0gGaAUFVX3lxTE1FbXZFUF84OFQyc1JJaGdod1lvVXhsM0d6aWlNRmJ5aGp4anBjQUFReFF3SjNfUWt5enJyQjlJNld2VlY0aGFwSGFXVGRZWnpXR3pMMXlyYWlQXzhTZHBDTVREQ1A2QUpzRDVwb2t6LUdqUkJNRGJCTVAwZ0JvYW9OaHBvQ1lWSWR0US16NEZKeWpPTER3ajBOTVE?oc=5",
+   "fecha": "2026-12-10T08:36:18+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "31edb4147c24"
+  },
+  {
+   "titulo": "The 2026 War on the Rocks Holiday Reading List",
+   "fuente": "War on the Rocks",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Zc2M4YktTMzNUQm5obEQ5STBhSEE1aXRPeXZfS3Vpd0w3Z0NEWVczRDMzMjYzSHdxLURSN2Z4SmVENFh6cHZPcE9XM2RDekRrZkpzWWtPTm1kMjZuZ0xScUhiVEQzbW1XVzllSXRqVlNlRkRZd1FnMHhQVW9OZw?oc=5",
+   "fecha": "2026-12-10T08:35:46+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "f2ae4fc7554c"
+  },
+  {
+   "titulo": "Oil futures: Crude steadies amid mixed signals, Brent around $90/b",
+   "fuente": "Quantum Commodity Intelligence",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVlYb1E1ZTQwSnpsTGVsRWQzbW1lcUJpVDlfb1JmcWxneFp1REEwTVRZU1lEZDYzcUYyc21jVXVtczUzRDdPbUhxa05yQTBsOUdrbVpVQjBSUWlOVWs2OHJ2X0VlNnVEYnE0Nmd3eW9LdUlrQzhlY1JfUWhpb2RNaGphVjVteDNmNFNwTUtSRjZnN25LQS0zOE1ER1ZzZzQ5cXNnZEQ3WEZMUQ?oc=5",
+   "fecha": "2026-12-10T08:31:45+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "99730d64452a"
+  },
+  {
+   "titulo": "China Faces Its Biggest Oil Demand Slump on Record",
+   "fuente": "Crude Oil Prices Today | OilPrice.com",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObjJ6emRlRFlHZzkwTGpuQjhUY0hMNFFsV2dpWkZXaTNQMlNOc0tZZW5LOVF3eFlYa29YZ0pUQVlqM0xlRmd1UGk5ckVzXy1KWE85aXBleWM2NExUWGctWjRWZHlBMmo4Q0NWd3laNnJlQmZkSXRXcHE1ZTU0Q21WMlRJV2xaNW1kZXZGLWVaZVAtN0V5S3piT2xwZ0xoaC1VU0tlM1VIRWVmd9IBrwFBVV95cUxOajFMd05lSkxuMVVYQndyQmlOWU5ubVU4SkxHZEEwSUo4Z3dSR3B3UFFZZWMtaV9raXZVVDlPWGNPMWVzMEI3MWhXbXBobkpuUDNmSXpLWEQwVkt3dHc4NnJwUGk0dmxBMjFhRHQwS2ZWUkhkVjROSWdfTEdrdkFDb3JJSGVPYkRJOF8zWlZLUm1WVzdrMHBYdm40VmNDY2tSVzQ1bjYtWnZSM1kteDc0?oc=5",
+   "fecha": "2026-12-10T08:30:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "b0082a379d10"
+  },
+  {
+   "titulo": "This Is the Olive Oil Ina Garten Always Keeps in Her Kitchen",
+   "fuente": "Allrecipes",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUZocnNIVkZ1RGVxWkd5bnExM1FLaEJNbGEzX01jempQdUtUN0xITmtrMFRjMGtscDdfTFY1UTZ5WWtQMDQ2dm5BVVdTZXZXR2RrZkJkbTdNSEN0OG0tMzlIMnhMNVl5UkpNbXB2NHpzQkp6bkctNHZLemxCcWxwZTRPRGJlQQ?oc=5",
+   "fecha": "2026-12-10T08:30:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "ee0766de1d87"
+  },
+  {
+   "titulo": "Women footballers want better tournament pay, conditions: FIFPRO",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
+   "fecha": "2026-12-10T08:22:24+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.",
+   "id": "fca0d1aeaf8b"
+  },
+  {
+   "titulo": "Dólar estadounidense: La Fed de línea dura respalda las perspectivas alcistas - ING",
+   "fuente": "FXStreet",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcTJCT0J3WUk5YnJaYUpETXBnT0E5RmZRT1ZnMEE4QVhuMzA3QXFPSXNRY2t4SjVvX3RFWEpSLUFscG8teUl2bTBZUkt0WG5uTjlsUjFtMldIdEtSUFFBTTBhaGhHeXhtdnk2VDhCQmVsR1VPeTZzck1pUVZaajlSTHRabW5nTWgyUFRXMDc4Y0pSMlp0OVFlYlM5U1NILTEtNjFmUFFMZW92X1A4NklqWDczOGt6bTBhdkl5ZXc5cw?oc=5",
+   "fecha": "2026-12-10T08:20:30+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "2cc073097812"
+  },
+  {
+   "titulo": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "fuente": "BBC Business",
+   "fuente_id": "bbc_business",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T08:18:07+00:00",
+   "tipo": "mercados",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+   "id": "f9c70c19729f"
+  },
+  {
+   "titulo": "Oil prices steady as supply outlook, U.S. inventory build weigh",
+   "fuente": "Investing.com",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTEFaYVNEaWdOck91Z1VTTjlyOS01UW85RUxjbDYwa09TSW1WLWdzOTZNRmg2MjhoQkg4LWRJUVkzZWRrWU5oMmxieHhmRUpabmE0YkduV0xnWV9HS3pPbmJocTN1MGVmVGJmZFVfNTdhRUkxbzJSbUhQdFJqcTF0RDV2QnRNQUJqczQ4Z2pMNTEwSVVKVlhhZDBWQlBEeDlDTHpTMDl6d3hHdkdLZVBKSEE0eFNIN2M?oc=5",
+   "fecha": "2026-12-10T08:12:09+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "f3cacc7cc842"
+  },
+  {
+   "titulo": "De Cartagena a Seúl: el talento murciano que conecta empresas y mercados a miles de kilómetros",
+   "fuente": "MurciaEconomía.com",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2VCUkFWd1pGbXJYN2t2N2p1cVJ0ajhDMzR5c0NjQmI2Zlo3OXkySlowVDRvR1lwTnBpeGUxOUx0U1Z4QlBpcFpxc0tkazBmUEFNcHlPUWo0N1VfaV84Nm81b09DT3gtUUlBY2gyRENka25KQkJIaVZzU2VIVlJDR19JYzVwZFZ3NnNnR1FUQXJMb0RPdzVSWl9nNHNocEx4NXFxN2EwLV92YWpGQXh4emIzVEZpNW5vUmxMYlR5WHJzMnNmTlI4a1hDNA?oc=5",
+   "fecha": "2026-12-10T08:10:32+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "7596dcfe368d"
+  },
+  {
+   "titulo": "La resaca de la Fed enfría a las bolsas europeas y pone a prueba soportes clave en el Ibex 35",
+   "fuente": "El Economista",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVUo0MUN0b2tPTDE3dk9ZdjJyNDhlNHI3dW9UNEJOZk1rVlplaUMxYi1MT0kyOGNUa2J4OHBDT3hyRWhEYmVtakxMbURVbnB2Y2xDZklGb2J4MlFtamR2b01SUFZGY3Q4X0JWdkpOdENsNzV1ckhXTmtQWGpmbXN5RE8zRkYzQU1udS1UdkN6cDR3YTVsX2lpTGR1U21VOHZsbE5zVXhiM3cxWDJiNEJwZ1lzSFoxWEVnajBwcmdHclpwRHFCSmhxT1U0MjRHTk9QUVItLTFRU0ZiLWNsS0JsZ01YTmcxNkVwSGNvcV9maVZpQVUweXZRc1ZPaWx0NFVEb1HSAewBQVVfeXFMUGd3X1ozalRFWFFKOTJWVkhzRV9BUlpZZUIwWVdZaHJWMC1OSXJCLVhfQm51ZUoxQUNhQXV4ZmtjTnhkRERCd2NYQmxkWDJvOWV5TEctd05pVE5xM282NkFYRXk5YzlOSDRacXd3NlRyVFZOYVp2MUxNZHJraUJ1Qmk2RXd4WVhuMmp2NkZ0UTFBY2JoLXVrUGg3ajNHbTR1ZVVveV9kS2VDQl9EMVhYOWN3WXdPZ0FrYmxjQ2hUd0RrUENOSXpKQ0hYbXIxOEtCZ2cyekdlVElIaHotamhPNTV5TGN0VktBNWItQm8?oc=5",
+   "fecha": "2026-12-10T08:10:29+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "d1325d730644"
+  },
+  {
+   "titulo": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
+   "fuente": "France 24",
+   "fuente_id": "france24",
+   "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
+   "fecha": "2026-12-10T08:08:11+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "François Picard is pleased to welcome Ondrej Ditrych, Senior Analyst at the European Union Institute for Security Studies (EUISS). “As Europeans, we don't always have full confidence in the United States and their position in the talks.” explains Ditrych. He joins France 24 to discuss Washington's p",
+   "id": "8cc63b0cd9a4"
+  },
+  {
+   "titulo": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
+   "fuente": "Bloomberg.com",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFo3U2ZxUkJxakIteUVXajZEalZCVTBtWEZwMUJqbFozbXphX2ppSmtQYmhHYWhXQWY5VDdDa2R4VGZWcVNXckVJYXV3eEl2U3hvRG5wZXdEV1JJWGF0TUoxMDZ1ZHZTZjB0ejR6Z2pPMERyTHp1bWpPOHA1RDdFUkp3OFlIUjIyLWMweFdPZk9LWkZwOF9aS0w0VUNXU2N6OHYyMXRaZ0h6UW9uVnB1UmJqZm5UQQ?oc=5",
+   "fecha": "2026-12-10T08:05:17+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "fb52e6fb8e81"
+  },
+  {
+   "titulo": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+   "fecha": "2026-12-10T08:05:01+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.",
+   "id": "c4e13a455669"
+  },
+  {
+   "titulo": "Eisenkot’s minority government set for confidence vote",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+   "fecha": "2026-12-10T08:04:55+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "Eisenkot’s minority government set for confidence vote",
+   "id": "88d9ea2c1f11"
+  },
+  {
+   "titulo": "Las bolsas europeas caen por la Fed restrictiva y el riesgo de Nvidia",
+   "fuente": "Investing.com España",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbG90TXBFRnlTZE1jc0ctSHp5ZkU5U2lwNDVYdDFxME5JdmVFakI0NmpTQWRmYnBGUVJjVjhFVGFtc1lJcVZScDUtM241czZ5eWUwczhwdzhRcERQRmpFRDdQX184V1F4a0dIeFBvMzQ0Wno1Z3FIZ1RBRTZla0RQY1FwaFdMWlhkb0JFU2dpb2U4aWhnRFk3bGlqb09VUjhlNzJKUXZZVUlzQXRPcS00bW9tc2ZLdFRjNmdRdVQ0aU9Jbzg?oc=5",
+   "fecha": "2026-12-10T08:04:00+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "d96b0f6e36d0"
+  },
+  {
+   "titulo": "La FED piensa en 2-3 subidas más en 2027. Apertura en video por Cárpatos",
+   "fuente": "Serenity Markets",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWdSN0s1aVl3ejgyN1dsNmdVYzZzRE9NbDBwanFPUXJ5N1pDNGhPUTNDeWhHYmc0d3JxNU93M0E1U01jS29XN0lmdWhyRkQ0TEdad0M4OEp2QkZSYU9HWWZoY0NFOFVVeVMwc1N5X0xmendMMW1PdzJWd0VaeVBKemZ0azNuR3ZMR1I0UTY2TTFjSGNfUUNhV0FkaGxUMlhOQVVvTlI2VWFHSlB0UE1fUXNjYVE?oc=5",
+   "fecha": "2026-12-10T08:02:05+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "f94ed1fbdf07"
+  },
+  {
+   "titulo": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz",
+   "fuente": "https://houseofsaud.com/",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5",
+   "fecha": "2026-12-10T08:01:39+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "46d5bc19c9df"
+  },
+  {
+   "titulo": "La Fed alienta al oro",
+   "fuente": "El Confidencial",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzRONUY5dEp1YUt4N3hZdTdYS2ZHWjMxMkVWWk1hc3JZa3hjWmhhazNWTTZUZ3V4Y2lNU0xVQ0otTDNaVllPMDA2T1dOc3VTVUVtQXFEVU54TDRCOEVHT2Q1SUtUX0xxaGtkQ2NpNXY4SjhlcW5ZNUJCOHhQWUVVQU9TY2d1OHgtOXB6Z19oY2JzTjdpNHdOdXkxejE?oc=5",
+   "fecha": "2026-12-10T08:01:00+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "42c1f33c8cc1"
+  },
+  {
+   "titulo": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop",
+   "fuente": "Bloomberg.com",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXNuRmUxckJjMUNhaW9PWVl0V09Vc2Z3ZVlQVzc1RlpFZDRVeG5SUGZGQVRaSnlSZVlsVy1lVVhhSnE4cXR6QUZLM2dJVTB6T3lKdjF2NFdJMVZ1SEdYMUZnWXBHMnFIaVpjTk5Dd0NBZVdoazE2eXF4Q2NxZm1wbTVfZjdDY0pSMEtBR01PVVpOc01ZaW9rN1NOM0NwbzVOcTdpbWJoeDJtVUktYzk5UGZR?oc=5",
+   "fecha": "2026-12-10T08:00:27+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "b5affa6524e3"
+  }
+ ],
+ "num_titulares": 341,
+ "aviso_legal": "Herramienta personal de apoyo a la decisión. No es asesoramiento financiero. Las rentabilidades pasadas no garantizan rentabilidades futuras."
+}
