@@ -210,5 +210,18 @@
    "shock_petroleo",
    "terrorismo"
   ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "postura": "escalonar",
+  "puntuacion": 27.8,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "banco_central_endurece",
+   "aranceles_sanciones",
+   "shock_petroleo",
+   "valoraciones_burbuja"
+  ]
  }
 ]
