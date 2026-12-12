@@ -223,5 +223,18 @@
    "shock_petroleo",
    "valoraciones_burbuja"
   ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "postura": "mantener_plan",
+  "puntuacion": 8.3,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "desescalada_acuerdo",
+   "aranceles_sanciones",
+   "banco_central_endurece",
+   "elecciones_politica"
+  ]
  }
 ]
