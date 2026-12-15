@@ -8,8 +8,8 @@
    "precio_desde": 106.5,
    "ref_desde": 161.05999755859375,
    "senal_desde": 6,
-   "resultado_pct": 1.15,
-   "referencia_pct": 2.42
+   "resultado_pct": 1.24,
+   "referencia_pct": 1.64
   },
   {
    "id": "DFEN",
@@ -18,8 +18,8 @@
    "precio_desde": 50.64,
    "ref_desde": 167.74000549316406,
    "senal_desde": 6,
-   "resultado_pct": 9.4,
-   "referencia_pct": -1.66
+   "resultado_pct": 8.51,
+   "referencia_pct": -2.41
   },
   {
    "id": "XDW0",
