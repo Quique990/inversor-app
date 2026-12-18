@@ -8,8 +8,12 @@
    "precio_desde": 106.5,
    "ref_desde": 161.05999755859375,
    "senal_desde": 6,
-   "resultado_pct": 1.22,
-   "referencia_pct": 0.53
+   "resultado_pct": 1.09,
+   "referencia_pct": 0.38,
+   "hasta": "2026-12-18",
+   "precio_hasta": 107.66,
+   "ref_hasta": 161.67999267578125,
+   "motivo_fin": "sin_senal"
   },
   {
    "id": "DFEN",
@@ -18,8 +22,8 @@
    "precio_desde": 50.64,
    "ref_desde": 167.74000549316406,
    "senal_desde": 6,
-   "resultado_pct": 8.49,
-   "referencia_pct": -3.47
+   "resultado_pct": 5.69,
+   "referencia_pct": -3.61
   },
   {
    "id": "XDW0",
@@ -37,9 +41,9 @@
   }
  ],
  "resumen": {
-  "cerrados": 1,
-  "abiertos": 2,
-  "ganan_a_referencia": 1,
+  "cerrados": 2,
+  "abiertos": 1,
+  "ganan_a_referencia": 2,
   "ventaja_media_pct": 0.71
  }
 }

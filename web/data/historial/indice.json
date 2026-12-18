@@ -301,5 +301,18 @@
    "desescalada_acuerdo",
    "elecciones_politica"
   ]
+ },
+ {
+  "fecha": "2026-12-18",
+  "postura": "precaucion",
+  "puntuacion": 19.5,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "banco_central_endurece",
+   "aranceles_sanciones",
+   "shock_petroleo",
+   "elecciones_politica"
+  ]
  }
 ]
