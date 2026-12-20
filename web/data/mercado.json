@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-19",
- "generado": "2026-12-19T07:39:13+00:00",
- "resumen": "Temas que dominan hoy: conflicto militar / invasión / ataque entre estados (intensidad 3/3); guerra comercial / aranceles / sanciones (intensidad 3/3); shock de oferta de petróleo / energía (intensidad 2/3); banco central sube tipos o endurece el tono (por sorpresa) (intensidad 2/3). Entorno de riesgo elevado. Mantén el plan, no hagas aportaciones extra grandes y revisa que tu fondo de emergencia esté cubierto. (Resumen automático sin IA.)",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20T07:42:07+00:00",
+ "resumen": "Temas que dominan hoy: conflicto militar / invasión / ataque entre estados (intensidad 3/3); shock de oferta de petróleo / energía (intensidad 2/3); desescalada / alto el fuego / acuerdo comercial (intensidad 1/3); guerra comercial / aranceles / sanciones (intensidad 1/3). Sigue con tu plan de inversión habitual. No hace falta hacer nada. (Resumen automático sin IA.)",
  "riesgos_a_vigilar": [],
  "tono_global": null,
  "ia": "ninguna",
@@ -10,32 +10,32 @@
    "tipo": "conflicto_militar",
    "nombre": "Conflicto militar / invasión / ataque entre estados",
    "intensidad": 3,
-   "titulares": 34,
+   "titulares": 43,
    "ejemplos": [
     {
-     "titulo": "Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus",
-     "fuente": "WPDE",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT19qOVlKTmRiemR3cXFEcWNfd3BnSEVTaDVQQjRJbV82Nml3Z3YyZ2VnYzJMdzJLZVJPU1IwRU9zNTA1eDMxaVZsd3hFR0tXN0xSRnQ4MU9RaXhoM3RKNTJzczByNVl5cS1KVkpMWUhBdGJjMkNsNnB1VEEwQndrLS1YeVNXUFZiV2xEaHhxc2VsUFdHR3N4Q1YxOFJ6U2g3YW40VXo5NlIzdTkwRFYtS3FkRQ?oc=5"
+     "titulo": "Russia loses 1,867 troops in war against Ukraine over 24 hours",
+     "fuente": "Ukrinform",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHVnY3FGdkYwS1dsbnpFNGEyVEwwMjc3NHFLU2IwWnV2ODAyRHNDUTFYaHJVX2ZObkNFdTlZMWFRUUZzY2JOdWl4aG8tZXpJRVZraWM4aXBkQ2hJbURLaUZLWGNOOGRlUTNONzNtQlNlU2FuZk5wQVZEZlNZdTNnWEpxZ055dXNWMDFrblFUeGgwdHhCNW14RTVRelJwNF9JNXd1RDZZUGlZVWZBeWpKT9IBtgFBVV95cUxQQzZ4YWk2N3gyUldnLUJJUHZZTGZPaUFVNTFocG1vU2tmOVl1RzhxSWdlTWxCMWtkMldFLXJkbFNKODV2VUxUNTdJMVJyM3JmUmpEdVZ1QjEyV3hvdEY0a1U0ZGxQV3F6SEdweURMdTliLWc4V3JndkZyZm5GWUxnbFFUVUJtaVVjVzZfczhpdEY2VkttOFRmNmV3bDcxTmxla1VPczNxalQ1aWxoN0NDTGV5T3VwZw?oc=5"
     },
     {
-     "titulo": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
-     "fuente": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5"
+     "titulo": "Schlichenmeyer: ‘Countdown’ a World War II buff’s dream",
+     "fuente": "TelegraphHerald.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzB6RThhWTVUNTRpajhnNmdNVTNKRWowdXl3aWJfLXcwbFVpZlFEQ3VNYnZWTGU1RkdmMHJjYUUxb1dHc2tTZFZWRmRHN1d5Z3hVdlBIbmZ5ODFJWGNGVjlxT1BGQVlYZUNDNlo4WGtDbWswdlR0ajBPUjdBVzMwWko2R3AyNHppcndhN3BEZEV2LW9xemNLUzBZRQ?oc=5"
     },
     {
-     "titulo": "Pentagon task force called for war colleges to study Trump’s political foes",
-     "fuente": "The Washington Post",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJTallmRjNORUZkZEVZZTh5OUYwZzRGSmNZcThnWThGUHJOWHBnbEg1U2hkcmxNclg5dXlHN0RyYm1wMTN6Q1EyTG9PS195WllBTEg0cnV0WEhrZ1E0NUItaXF1V0xGc0NXTlZQUVhFYlJiUzlaQ2syd0d2VjdJQVBIdFNJSEoxSkdPN2ZMTEEyOFBVdkQw?oc=5"
+     "titulo": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+     "fuente": "The Herald Journal",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR2hGdC1FOUxrVzdTTl9jUlFoTHFaSnNvY1VuNl82eVcweThDc3FWYzJnaGtfTWVMQWV1VjZ2cEpTSjhfVmR5UGZ4UGNXYVE3VGNOZllyZ05BbDZlUy1YcExOMTczbGJaLTRyTEJoZ1NoVEI4YmJmSmZlY1dMa0FIUS1mVXNDYXNIcU1JVmFEU3haZk10MmVwcklVb3JJTmRTVTBrdElhRndGd1FwSm1rT1c1bFBYOTVBcmcxbEJOcW1FcExGRVFHYkhZUGNTaEZIOUlLbG1yWUM0Nk9GcjRiWDRNb2FuWm9fdVpwZWZiYjl6aGhaa2xSdQ?oc=5"
     },
     {
-     "titulo": "Putin Pours Record Sums Into War as Russia’s Economy Sputters, Testing Trump’s Peace Push",
-     "fuente": "The Cipher Brief",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0REWlRzbEFfSUdBeWtPTjZFTTNpTDEtcWhyYmhfMkxGWU9CSVdzTFkxZjV6N25ZUTRRamZldWdRS21wR0p2bDJnNDBYQTM1MHBUR0c5WFFWN1hkSktMLVdDYllUcU1WRjdSeFVQM0FUbTliRFQydGt1S1ZueWNuUnktU19xazlCdDZucHpjMGJLWkxtaVU1VG53T2xidGRpeEhxbXR5S05zM2w3YS1DaEVndGFRdmla?oc=5"
+     "titulo": "Neither at war nor at peace, NATO weighs security needs",
+     "fuente": "The Journal Gazette",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdmozV3pxUGtsYkJUa1Fqb2V1Y05kOXN5cm1vNDZTdFphMV84M0pnS0N1SWdLXzNaM0w3NGpFenhRdzdMeVB1Q0FNTm02NFM3Wkk5WGlBOW0yWWQ0Sl9CZy01ZVhVSGh4a1ZveHdEX3o2UUF2QU1jaGZqelltWm5hdk9venhjQnBsS1NmTVhRdGhhS3lOMGVSc29Cejg4czZ4X3RfVG1UcVNkbGRaRzYtQlo4MUpicmt3SC1rMjJGbmVDNU5UbWlmdzViVk5qbDllWnpNZUVmY2x5Y21GeWZV?oc=5"
     },
     {
-     "titulo": "Is the Iran War accelerating the End of the Oil Age?",
-     "fuente": "Informed Comment",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZVh0eFNfd3lBSmRydWRSVnhBcHFwSHFVdkEzUHNVSURKUHVsXy1JZWF1aUVVWG1Vb210UkdUOTZLMlNiNUViSUZmbGhSeWVRQy0ySk5kQk9MbE1xalRROWhFcG4wVE4tWmc0?oc=5"
+     "titulo": "Ukraine War, Day 1,760: Russia Behind Blast at Serbia Defense Plant — US Intelligence",
+     "fuente": "EA WorldView",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0RJeHpsel9BRXNQdWE5Z3AtcTJ2Umc0eFNSYncwbzlZdDVvQldmbXJ6cFhGQUFOMS1US2lYRnVoTS1rUnBqTXlzM2phLThPZmwzalZBbGZ5SHVYRFBPYXg3SnVhR1l6b0RQZ3Z5YUtLR1dJMmVGcEtQN08wNWktX01nYnZSNXc5eWlfdFpFcVNnTHpQdXdDWWtHZzFxSzVlMl9zc3ZiNA?oc=5"
     }
    ],
    "explicacion_ia": null,
@@ -62,90 +62,35 @@
    ]
   },
   {
-   "tipo": "aranceles_sanciones",
-   "nombre": "Guerra comercial / aranceles / sanciones",
-   "intensidad": 3,
-   "titulares": 13,
-   "ejemplos": [
-    {
-     "titulo": "Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus",
-     "fuente": "WPDE",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT19qOVlKTmRiemR3cXFEcWNfd3BnSEVTaDVQQjRJbV82Nml3Z3YyZ2VnYzJMdzJLZVJPU1IwRU9zNTA1eDMxaVZsd3hFR0tXN0xSRnQ4MU9RaXhoM3RKNTJzczByNVl5cS1KVkpMWUhBdGJjMkNsNnB1VEEwQndrLS1YeVNXUFZiV2xEaHhxc2VsUFdHR3N4Q1YxOFJ6U2g3YW40VXo5NlIzdTkwRFYtS3FkRQ?oc=5"
-    },
-    {
-     "titulo": "Ending war and sanctions alone won’t revive Iran’s economy, experts warn",
-     "fuente": "Iran International",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sWTV6d0pIS0ZSVnhnclpOaFVyejh2Mm5oTE9wSHhZNVVRamExU2ZiUWtKUXA2Smp5ejlkVXp2dTFuTzhGaVRSeHRteExhZnp0Y2c?oc=5"
-    },
-    {
-     "titulo": "Nike pierde la mitad de su valor en Bolsa entre los aranceles de Trump, su desplome de China y el agotamiento de sus zapatillas estrella",
-     "fuente": "Vozpopuli",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSUtrbzY0UmV1V0FPR3d4eThmWUI3UVBBMUtGLWdfRlh5TzRrNEZDeGNFMzFaWGhWZGFON01rLWs0UFBIV1gtNGZsT3JGcXk0UVk2VzVzQUFiX0t5c0ItLVdNWGdNZ1FfV1pVY0kwYk5kTWIyLUhOTUlRVjZDNmRNbXoxQnJrTzJ6VnVONUhOZUUwaXdyV19ONFV5a1Z6MXhkSjNQVTllY3dIbXE2WkFLWEFzUGdYTkdfODktdmV2b095N3NuX2ttTU82Z3VrUE9wT19HclRnRlI2MkxqRzNoLVFkVnFwbm0zR244NUJid28taHUzT2pZb2hISFZrX0E4alM0MmNFMWhjdWk0WVh2a0l30gGXAkFVX3lxTFBPYWxYYjRZaGhhMDBZVms2Vnh3NzI3dTY0NGVWWFd4M2xQUXlMUnhRSHM1V1dBeS1tZ0hZUUpVdndpQmE4RUFHY0hKdy1tR1VqNDgwSUdPcmJZdmk0ZTlfcEtjX0phSnVvVU95enY1ZXF4cnhSUzBUOURTd19fUmlBQmlBWTBaQTV0bjJydkZUNUQ4ZXZlYU9ROVNubUUzd3c1akoxTHFPRDY5QWg4cHdLT0xSTTdFU2U4SkxQdWtaQ2xWazZ5SE1GVVVUMzF6dmx2bmdwbkwzWGtPX2hiSVE3YnNlaHBnNmNfLUZLeVNhVHphT3htUV9fZ1UwRG15TWRaWHNDeGpJUlpsTXdGZS1iTDlVdzZiQQ?oc=5"
-    },
-    {
-     "titulo": "U.S. sanctions 11 entities and five people linked to the Cuban regime",
-     "fuente": "NBC 6 South Florida",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzFrbmEzVW9rSDh5MG4wRDdXMXRpZ0FfODBsWTk3QkRYOTU0SGtlSkxmam9nN1JCcklrZTFTMWVmVjRFN2Q0ZnhvUUFLYTBlQ1lsQnpUd1VmWktTemRyblRqZXBMUFhmZzZWZ19xb3k5d3ZSOXpUejlORVZQOEhvcTJRWW5pN3djWDhNZEdCY3hBWFktTTh2Vm5HOGJ4OXdiSnZ4TGMwWG96OEhMWkhxUmxtLVJBYm56aEHSAcIBQVVfeXFMTmJneVZkUGhhb2lvMnZZVTZVQURIUTc5YmdHbGFKcjcyV2lHMlI1VU1sbWtPZWhfZDFERlIwNlFPY2lwbjluSE5Pa3FEZGVmRWRzUy0zSnRxX2pHcFlHTEh2OU1SeFF2SHBwS1B2THdsaU5XUFdpWGVac2s1SW9EMG0tZnhuU2R1eFU3Q3ZnX2E1ZG5UcTZfUnRzVXd0djhQTHhMT0Y2T2NFTld1LW9nV0g5d0NxZV9LLVZJcEhXRkRDdHc?oc=5"
-    },
-    {
-     "titulo": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
-     "fuente": "Supply Chain Dive",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXRlTDZIV2h6Z1RzOVVGREhqWjdxNGl0V1hKeFdaZVE0T0JPZlJwRmRjdTBsZ0pDamF3dFVVVTI0UGYwT045YkU3djQ1ZGJya1MxcVlSYnZOd1VWYmxHbktMYTRBMW9fVHBOVWp2a09USXhuakpZcThEODBDLUduUEVVbFl4YkRMdUtKQlVxaTZONU9FWl9CdUoxYkJVTXlUa0NlaTRoWXAySklqN1E?oc=5"
-    }
-   ],
-   "explicacion_ia": null,
-   "region": null,
-   "gdelt_ratio": 0.8,
-   "impacto_tipico": {
-    "renta_variable": -1,
-    "renta_fija_calidad": 1,
-    "oro": 1,
-    "dolar": 0,
-    "petroleo": -1
-   },
-   "historia": {
-    "nota": "Abril 2025: el S&P 500 cayó ~12% en 4 días tras los aranceles del 2 de abril, subió un 9.5% en un día al anunciarse la pausa y superó máximos en menos de 20 semanas. El rebote se debió sobre todo a la marcha atrás de la política, no a que el shock fuera inocuo.",
-    "fuente": "AP; BIS Quarterly Review (sept. 2025)"
-   },
-   "matices": [
-    {
-     "Mercado muy sensible a titulares de \"pausa\" o \"acuerdo\"": "movimientos bruscos en ambos sentidos."
-    },
-    {
-     "No vender en el pánico inicial": "el riesgo de perderse el rebote es alto."
-    }
-   ]
-  },
-  {
    "tipo": "shock_petroleo",
    "nombre": "Shock de oferta de petróleo / energía",
    "intensidad": 2,
-   "titulares": 6,
+   "titulares": 7,
    "ejemplos": [
     {
-     "titulo": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says: how 11 outlets framed it",
-     "fuente": "NewsCord",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXZPTXdXeHlYQ0p3YTdPNTh6ZmZtZlhDTVp0dF9DbGJuRVFRNk5fNmE5bXRicTJtVGRXdEhLQmJxc1NWSVEwMmltQl9uaTF5TjNrQkswS1RxYWU5M284TV9ZR0Y4X3RxY1oxNEcxTU54Ukg5RGRBYUtYWV92amxwMVhQM1RTaGJHWFF4cXFOM2ZYZUt6NGdhNGppaHlNVS1kMGlxNzVxZEhWVGdZZGsyMW9HeFFzOEFQSnBUcmVicFZEby12NGdYNzAtNUxvMnJZZ2NaR3VLVXdxZGNQS1pSNy02dTNVZUU5?oc=5"
+     "titulo": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio",
+     "fuente": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWFJaUk1KRlllclo3TVVweUk3MHFCS2d4WHBBX0k1dlJLUzVtQ2Vvb3JQVERXQ2tHZV9aeWFfV184RmhQWVJPNjFGX0V0bE5HeTRxaDVvRU1SX1ZfeUR0ZFVDUkt2bDBtYXp6RWQxZzl6bUhEY3paN1hyZl9IdHNlSTRrZDM5X1U4YTZmbk1DeVBGMm9wanBiRUFpRVVyUEJnUGhVNGU2blpTcDhJM2tXZ0lWUDFISW5Eam9jM1JBTXYtOUtrWEZUTEZ2cng4ZTJtVzFCVEQ2VDluMUdSQ09iSkpzYlA1ak5PelJybzZZRmVxUTBQeGdZcURFdWJ6N2pzWjBDVdIBiwJBVV95cUxObGt3MGxHYmg5VEhodWtCQnk2M0ZnNmRwanFrZGZrUGtwaUVpUEVydTNvM0hMYVI2R3JBdk04MERXVzlvXzhrdjNUOGhXd3VzeVFqZ0piTV90TllPNzBGdjBwT1RaWHR5dXZ5NkNhZXREd0tTczEwVDB6b1REci1RRkpiaXp6RU5hOTVHOXFzY1Zlc0g5azhKZmdibmRaV2ZlX0Y4VzV4cnd0R0J4WUY2RDNPeEt5XzZIUkZkNUVFVXloZk8zT19BZE9aOWt5anFUdzZMa0VIR2hBYXRpRmViMXhLdFdLeHhJSDc1WjJqZWY2VEdCbXRLcVJQU19mTHlnVHJ3eWRzMlZJZEU?oc=5"
     },
     {
-     "titulo": "Kuwait’s refining strategy faces the Strait of Hormuz test",
-     "fuente": "Al Majalla",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUZ4SFNJS2hGV3pNeGVGNktpUVUycmI5TmtvdlJZOEFfU1gwaTdybXQ3ZmlRVnVZbG9SQnlQOXVIWmpQYzY3ekl1VWMwcDBDYmVkZERsOFR5OHg2elZzcnBkRE52SFVrdEJtVVFYVG9YOGdGaEVyNlA2YTVTWkNLeTEyRl9YQlFHcGc3M3Q0bWl6dWZYNFoyS19zaXRGNDhiazlxZEJBRzJhY2dOR3U0cQ?oc=5"
+     "titulo": "Strait of Hormuz energy flows recover to 80%, Iranian oil remains blocked: Rubio",
+     "fuente": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSkNkejZCTEpHd1kzLXZtX2Npb3puZXdRRFJhenhTaGc2cE12OVhCWElSNVJyZk5sREtsQUpyWnpsTWJLZzcxbVFOSmw1UWtQX3ZzUFZ3bk1VM01URTM1UXVsNlFjU0t4QlI1OWJjM1Z0Q0ZuWFpkdnZSdUdhUDBROUFLMFFEVVItanhNRDFwb2QwaGFEY0JDNWRSbFRLSWF1Z3U5am80Q01jRGR5OGlISTk1YXh1blJqWks1c3Nzc1BhLUVsUlJaYlR1OTc4ODdtRVhxVTN5RExxQlJVbVJMZGZKTlN1U3NWZFpxLUVHNGJ0UWRZaWtPWEFR0gH_AUFVX3lxTE8xRkgtN1dZUkpkbkplSEN5cWxFUzhqOXBIUXY1Mlo0MG5uWkh6R0tQMGxxMGk2VlJhemZldmNNanhqY1Z2RWoyRUpaQkYwX1VaVnNjbDhHYkVyb2UtT25wUThpSEdTX2ptYzZlQVRuUnhXS0FqR3RPcUVXQXNQR2pXUHlfYUhuMEdXelZKdWRaYTV5WDVBVFpjUlMxRk9GX1BvVzZqLU1vaXNfb2NqcVlmTEFFaWtXaTlYX01QRGtTaURQS0tkd2QxRW5ZRXBJOU5kTzFXOGt3V1QydllzQ2pHWkVfXy1uN3MzUTMyV1VyWFFzeVp3UTVYTjJQSTh6UQ?oc=5"
     },
     {
-     "titulo": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-     "fuente": "CNN",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5"
+     "titulo": "IRGC Navy says four oil tankers caught fire near Strait of Hormuz",
+     "fuente": "ABNA English",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVBickxIOFM3T0Y0SkhpNm5Oc2tKaFgtZlB3SndsSlZQSkxSeUloWVd3RUk1SXkwUDVJdUZLVHRwbHJ1cmZUekY3WXVEYktrV2NtX0EycEhHZEZ2MVFzZ2x1TDFZMW5PeTZiazFROXN2RjdMZWMtdTlHNWZyVmlGdFdsTENoamRWRFc4bzJ3dGtiWDRjaGJwaDV0b256WlYyVGc?oc=5"
     },
     {
-     "titulo": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-     "fuente": "EnergyNow.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5"
+     "titulo": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027",
+     "fuente": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjZDYTM3SDhJT0ZTRDEyTkVEZFNqRXg4OXJteWxMUUYydjYtc28tU1BvRlltVVNCOFJRaF9EQkF2NWVGSmRxYUg2dGJKazNPM2FEV1Y5dF9XZmI1bjBMcUhFRXVHZlRwejBGeDlqdzVaNUZtcno2MFdRdHg5VzRpLXNaNFNsbDFJZzlrQnpGbXVHQUZnNVMwdmhObE44LUxsZUhmSGtFWXU?oc=5"
     },
     {
-     "titulo": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-     "fuente": "Deutsche Welle",
-     "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf"
+     "titulo": "Iran bans vessel traffic in Strait of Hormuz due to severe weather – state media",
+     "fuente": "Iran International",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ONzBHZ1J3Y2ZVYkw4b3pNQS1BMjZncm5WcnNRUDY5WDZoTk9vWC1xSnZUenJxLUw1MFluTGsxdGdBZ2FVYlBXRGxDT0YydjJWakE?oc=5"
     }
    ],
    "explicacion_ia": null,
@@ -168,73 +113,30 @@
    ]
   },
   {
-   "tipo": "banco_central_endurece",
-   "nombre": "Banco central sube tipos o endurece el tono (por sorpresa)",
-   "intensidad": 2,
-   "titulares": 5,
-   "ejemplos": [
-    {
-     "titulo": "Lagarde apunta a una nueva subida de tipos del BCE y pasa el testigo a Hernández de Cos",
-     "fuente": "MONCLOA.COM",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWpnWEVVOS1UdDJ4bDZuQW42QVA2azVLR3FjWHlaZWU4cENpQkdLVmM5YnhtbmhVT2pIUDNla1A5WFhEeHRqUS1vRXh0VTFMbG1LVFFxTG1HRUctQUUtcWVSbVI2aXBjWHN4N1JoS2hfdG5JdFJFb2NRU0FRNXZFUVQ0bGFUV1dxTGc?oc=5"
-    },
-    {
-     "titulo": "Lagarde prevé que Hernández de Cos asuma la próxima subida de tipos del BCE",
-     "fuente": "RTVE.es",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa21qakswZ0tacXZNQXNzcXFZOHhLZDhjTzZ5d3o3TVMxdE9FMDNpZVkwcFFxejhIcG9fRHktR2tHMEdZMElTZktVdXlTMGRtQU5OSjFQSXBFd1Q1UVJpSFJXTy14aUhpRW9wZVYzaWpXYXBxVzNJdUpFajFHUWpMX042TGk5T3NEMnBzdFA2V2pSQ3liWXU2b00yTnl1cFl0TmhGaEN0V0FpRm1STS1xTQ?oc=5"
-    },
-    {
-     "titulo": "El BCE avala las expectativas de una subida de tipos al 3 % - Revista Inversión",
-     "fuente": "Finanzas.com",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MRkphR2thZ1JpOVE3QlVCM19PaThrdHItTm9mdWJzWDlyZlhCUEdzdnVSNnByYjFnQXdkdmVWSV83TFQxMU12dklFYTNpVzh0ZmlZNEhJMkplZUk4Zi1YbUpBV1NoOHZ6WUNFamJSenRCMW4tcHNKR1FSd2nSAYIBQVVfeXFMT2FKS1ViSVZzdllVLVJKWW5ZRG1OeF9VQ2lxcHNxR1hTczNuME1wajdYeGpkcF9kUnREaFludThNa2F0czR4M1YxSUUweDJvb2VjR3hjOGVwUDlYd2l2YnBFeGhqMzdEMklBMHQ4dGs3Z2dfOUtHWFdNX2d5TnpPTWE3QQ?oc=5"
-    },
-    {
-     "titulo": "Kazimir, del BCE, afirma que podría ser necesario un mayor endurecimiento de la política monetaria",
-     "fuente": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFJJaUdicmUzMFBwZ19nNXBEOUNEY2VUMDVVQk1GbTcwN2RXTWQ3Tk9CckV4UGxJOGt0N0ZQMVlPeUpEOTJjZ2RjNGRxbGI5VVB0M1VYSEcxYlF2aGpjVmhFLUw0dllpek90M0tZQlZ4YnpMcVlEMC05SHkwdWxjcFppd3BtSWF5UXVGTWZR?oc=5"
-    },
-    {
-     "titulo": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-     "fuente": "CNBC Markets",
-     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-    }
-   ],
-   "explicacion_ia": null,
-   "region": null,
-   "gdelt_ratio": null,
-   "impacto_tipico": {
-    "renta_variable": -1,
-    "renta_fija_calidad": -1,
-    "oro": -1,
-    "dolar": 1,
-    "petroleo": 0
-   },
-   "historia": null,
-   "matices": [
-    "Lo que mueve el mercado es la SORPRESA frente a lo descontado, no la decisión en sí.",
-    "Una subida ya esperada suele tener impacto pequeño."
-   ]
-  },
-  {
    "tipo": "desescalada_acuerdo",
    "nombre": "Desescalada / alto el fuego / acuerdo comercial",
    "intensidad": 1,
-   "titulares": 3,
+   "titulares": 4,
    "ejemplos": [
     {
-     "titulo": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
-     "fuente": "The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmItam5NbnNnLWR2dV81blctQ0FTZDRzNEhFek9hVFBxWVFaX1NhanZsZGFJNlBfejJhQUFNMDR1Q0k0NUhBS29XS3pwT28xTnpkUWFid2pXYTJxZEdnMG9hNkdGbjNyZldEOHpvT0Zob3k4Mk8xSWFwUnY4YUtpOUh3M1FUcEVIZmlycmstSzltazdXMjdKX191cWZiN0dDZ2RYR1BBeFd3SWMyenBKekc5OUtwaUdmQjR4LXNqeDRTc1BGeFRtRmdjTVlxZlUzVmQ5X2pUcXI0MWdBNWE4dWZR?oc=5"
+     "titulo": "Jorge León (Rystad Energy): “No veremos caídas de precios del diésel a menos que haya acuerdo de paz en Rusia o en Oriente Próximo”",
+     "fuente": "Cinco Días Mercados",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html"
     },
     {
-     "titulo": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
-     "fuente": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border"
-    },
-    {
-     "titulo": "China warns Japan to 'stop crossing the line' on Taiwan",
+     "titulo": "Sudan war still world's largest humanitarian crisis",
      "fuente": "Deutsche Welle",
-     "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf"
+     "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+     "titulo": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+     "fuente": "France 24",
+     "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
+    },
+    {
+     "titulo": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+     "fuente": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
     }
    ],
    "explicacion_ia": null,
@@ -253,42 +155,92 @@
    ]
   },
   {
-   "tipo": "elecciones_politica",
-   "nombre": "Elecciones / incertidumbre política relevante",
+   "tipo": "aranceles_sanciones",
+   "nombre": "Guerra comercial / aranceles / sanciones",
+   "intensidad": 1,
+   "titulares": 4,
+   "ejemplos": [
+    {
+     "titulo": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
+     "fuente": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHBhZDVXdTZINnZ3bTRsbHBQa1Z6MFFyNVBwRmRsbkxPM2RqUndkM0RtbGg4TWt6TWJmanhRMXlXd2hJSXJuUUJyUWwzR05oRjVmeElZTEhnaERhdTV6T2hlR1dMRVRuU0xNU0RULXpxNWVFdUdsVmNXbG5XT2ZPZElrOWNwVm5UTEZXem1xTWhjUWhGcFdqdm51NzBJVGtVdDM4eVJaYXpOd29YUHQtYUZvUHpFUQ?oc=5"
+    },
+    {
+     "titulo": "Bahamas PM Davis to mirror U.S. sanctions targeting his nationals; orders corruption probe",
+     "fuente": "Miami Herald",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMktWWnBOTzY1WUZPU2ViUzFULTRJWDM5ajNZUEY0QVVESlM0RlhQQmYzaDh0Y2hyTHktY2hMM1NsazByREhfWXBVUWU5V011akdhbGdpdTBWeENya0JqdWFGVklNRF8zazFPQmR0bXJUd3poWktERWdNWUdCczNwYWN6YmF5R0RHckHSAYoBQVVfeXFMT1FaT0Q4QXNzWXI5UFRnaFZjZHVRYWpIcVU5T2VvbnZPNVpTbU5HVkozMVlNMjl2aGhnQWdWNngtQ0p2ZGJZNTlSUTdDd0ZrNVZkRzVhc0lyRGtLLTRYVDRTRGFmVER4ODlVQzJxX3JnSjJxaF9vdGZ3T0N0OG1NUVJraDVQdlluSENB?oc=5"
+    },
+    {
+     "titulo": "Se busca banco europeo para salvar a tribunal internacional en riesgo",
+     "fuente": "El País Internacional",
+     "url": "https://elpais.com/internacional/2026-12-19/se-busca-banco-europeo-para-salvar-a-tribunal-internacional-en-riesgo.html"
+    },
+    {
+     "titulo": "EE UU golpea al sector financiero cubano con 11 sanciones en medio de la tensión por una posible intervención en la isla",
+     "fuente": "El País Internacional",
+     "url": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html"
+    }
+   ],
+   "explicacion_ia": null,
+   "region": null,
+   "gdelt_ratio": 0.79,
+   "impacto_tipico": {
+    "renta_variable": -1,
+    "renta_fija_calidad": 1,
+    "oro": 1,
+    "dolar": 0,
+    "petroleo": -1
+   },
+   "historia": {
+    "nota": "Abril 2025: el S&P 500 cayó ~12% en 4 días tras los aranceles del 2 de abril, subió un 9.5% en un día al anunciarse la pausa y superó máximos en menos de 20 semanas. El rebote se debió sobre todo a la marcha atrás de la política, no a que el shock fuera inocuo.",
+    "fuente": "AP; BIS Quarterly Review (sept. 2025)"
+   },
+   "matices": [
+    {
+     "Mercado muy sensible a titulares de \"pausa\" o \"acuerdo\"": "movimientos bruscos en ambos sentidos."
+    },
+    {
+     "No vender en el pánico inicial": "el riesgo de perderse el rebote es alto."
+    }
+   ]
+  },
+  {
+   "tipo": "banco_central_endurece",
+   "nombre": "Banco central sube tipos o endurece el tono (por sorpresa)",
    "intensidad": 1,
    "titulares": 3,
    "ejemplos": [
     {
-     "titulo": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-     "fuente": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
+     "titulo": "El BCE sube los tipos de interés al 2,75 %: cómo afecta al bolsillo",
+     "fuente": "CMMedia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFNyNDdKSndGckJsOTJKdTQ3Rk5HeGJyQWVVYkVuRzdfdDJyV05RQ2ZkbnlHVUg4SlRsTmo3ZFFPMGlJa0R4Tjk0QWxXX1lWeU1KeG9NTVEyOHRPdkJBcTJrYU92Z2RlWWtvQlpKdGpzLU4tMGlEcUF3QTF5SW5aUFE0Q2JVbnlPLTVQQVluWDYxeVFiRi1QQUhSMk5mSEdMenJ3TnJnVQ?oc=5"
     },
     {
-     "titulo": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-     "fuente": "Al Jazeera",
-     "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss"
+     "titulo": "Damià Rey (UB), en La Vanguardia: la subida de tipos del BCE",
+     "fuente": "UB - Universitat de Barcelona",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkRE13RXZJV2RDMjVjSWhoQWVxdlRLRmZvd3FMangzcVlNLTNQSGpuUTI3T2EtUnl1cDA4a3RYeHZWTTUzWG5wWjdqTFRKQXhiWGtuLUNxUFozTlZZNkowYWRYdmJTbDFBS2YyY1pJUmQ?oc=5"
     },
     {
-     "titulo": "What Sara Duterte's ouster means for Philippine politics",
-     "fuente": "Deutsche Welle",
-     "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf"
+     "titulo": "La subida de tipos del BCE aboca a los españoles a un 2027 de hipotecas más caras y ahorros castigados por ...",
+     "fuente": "OkDiario",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDZ1dTVxRzdxMTdqMEdZQ2Z5TURrcW9fZHNyR1g0M1pid1N3bmM1Y0pNdmVZWnZPYXRiZ3EwZVpzQXF6RFVMTXJfalhpWEtkYW9OYm4xcm1udWpzU0dpWkN4TlpyVEV3dXdwcE9uR2Q1NFFHMlJTeS1zS1UwbHd4SU5hN0pUUFF5TklHRG9GZTFoTU1hTnBGNEJiS3hNQ2hLS1ZJQk5lR3FtMUdvVTVjMjVSRzhQVzllVzZvRlRMR3QzNHl4b1hUWdIBzgFBVV95cUxPUDFkN1gtUWR5RnRvVFV4Y1kzQmhZWHpYV1V5dV9OQ2F2cW5NZWxjQm0xXzJtdlF3dktWd0dSYURMMWJCbkdkdFptVEdsLThMTU5XRV9TQjZUa1BiMFdlb2NrQmFHdWQwNUQweFl0dnRiVlZyTGs2TEZzampVdno0cDQ2S1EwOUdMRHpNejlmdG93Tjhfby16UlY3dmI4eE9vME5aSnU1X3RsNHIxOV85MFZGUWZ1YWxEYkRuZ21TSEZLd0l1S25lcjlLY2tnZw?oc=5"
     }
    ],
    "explicacion_ia": null,
    "region": null,
    "gdelt_ratio": null,
    "impacto_tipico": {
-    "renta_variable": 0,
-    "renta_fija_calidad": 0,
-    "oro": 0,
-    "dolar": 0,
+    "renta_variable": -1,
+    "renta_fija_calidad": -1,
+    "oro": -1,
+    "dolar": 1,
     "petroleo": 0
    },
-   "historia": {
-    "nota": "Los años de midterms en EE. UU. son históricamente los más volátiles del ciclo presidencial, pero el mercado suele subir en los 12 meses siguientes a la cita. El partido ganador no predice la rentabilidad.",
-    "fuente": "LPL Research; Fidelity; BlackRock (2026)"
-   },
-   "matices": []
+   "historia": null,
+   "matices": [
+    "Lo que mueve el mercado es la SORPRESA frente a lo descontado, no la decisión en sí.",
+    "Una subida ya esperada suele tener impacto pequeño."
+   ]
   }
  ],
  "decision": {
@@ -301,12 +253,12 @@
    "var_1m": 0.71,
    "vix": 17.39,
    "vstoxx": null,
-   "brent_3m": -13.33,
+   "brent_3m": -15.47,
    "oro_1m": -1.71,
    "sahm": null,
    "curva_10a3m": null,
    "curva_min_24m": null,
-   "high_yield": null,
+   "high_yield": 3.71,
    "ipc_eeuu": null,
    "ipca_euro": 1.9,
    "tipo_bce": 2.5,
@@ -314,12 +266,10 @@
    "gpr_media_1a": 175.76
   },
   "regimen": {
-   "principal": "inflacion_alta",
+   "principal": "expansion",
    "recesion_probable": false,
-   "inflacion_alta": true,
-   "motivos": [
-    "Los bancos centrales están endureciendo el tono."
-   ]
+   "inflacion_alta": false,
+   "motivos": []
   },
   "puntuacion": 2.6,
   "factores": [
@@ -334,15 +284,13 @@
     "puntos": 0
    }
   ],
-  "postura": "precaucion",
+  "postura": "mantener_plan",
   "multiplicador_extra": 0,
   "tramos": 3,
   "tendencia_bajista": false,
-  "avisos": [
-   "Shock de petróleo con inflación alta: es la combinación de 1973, la más dañina para la bolsa."
-  ],
-  "texto_postura": "Entorno de riesgo elevado. Mantén el plan, no hagas aportaciones extra grandes y revisa que tu fondo de emergencia esté cubierto.",
-  "confianza": "baja"
+  "avisos": [],
+  "texto_postura": "Sigue con tu plan de inversión habitual. No hace falta hacer nada.",
+  "confianza": "media"
  },
  "ideas": {
   "limites": {
@@ -404,7 +352,7 @@
     "moneda": "EUR",
     "ter": 0.07,
     "riesgo": "Riesgo bajo, pero pierden valor si los tipos suben (como en 2022).",
-    "senal": 4,
+    "senal": 3,
     "motivos": [
      {
       "evento": "Conflicto militar / invasión / ataque entre estados",
@@ -416,16 +364,16 @@
      {
       "evento": "Guerra comercial / aranceles / sanciones",
       "tipo": "aranceles_sanciones",
-      "intensidad": 3,
+      "intensidad": 1,
       "impacto": 1,
-      "aporte": 3
+      "aporte": 1
      },
      {
       "evento": "Banco central sube tipos o endurece el tono (por sorpresa)",
       "tipo": "banco_central_endurece",
-      "intensidad": 2,
+      "intensidad": 1,
       "impacto": -1,
-      "aporte": -2
+      "aporte": -1
      }
     ],
     "precio": {
@@ -487,59 +435,6 @@
     "explicacion": "Las noticias van a favor, pero el precio va en contra (está por debajo de su media de 50 sesiones). Espera a que el precio lo confirme."
    },
    {
-    "id": "8PSG",
-    "tema": "Oro",
-    "clase": "oro",
-    "nombre": "Invesco Physical Gold ETC",
-    "isin": "IE00B579F325",
-    "yahoo": "8PSG.DE",
-    "moneda": "EUR",
-    "ter": 0.12,
-    "riesgo": "Puede pasar años sin subir; reacciona a tipos de interés reales y al dólar, no solo a las guerras.",
-    "senal": 5,
-    "motivos": [
-     {
-      "evento": "Conflicto militar / invasión / ataque entre estados",
-      "tipo": "conflicto_militar",
-      "intensidad": 3,
-      "impacto": 1,
-      "aporte": 3
-     },
-     {
-      "evento": "Guerra comercial / aranceles / sanciones",
-      "tipo": "aranceles_sanciones",
-      "intensidad": 3,
-      "impacto": 1,
-      "aporte": 3
-     },
-     {
-      "evento": "Shock de oferta de petróleo / energía",
-      "tipo": "shock_petroleo",
-      "intensidad": 2,
-      "impacto": 1,
-      "aporte": 2
-     },
-     {
-      "evento": "Banco central sube tipos o endurece el tono (por sorpresa)",
-      "tipo": "banco_central_endurece",
-      "intensidad": 2,
-      "impacto": -1,
-      "aporte": -2
-     }
-    ],
-    "precio": {
-     "fecha": "2026-12-17",
-     "ultimo": 330.2,
-     "var_1m": -2.238274911183158,
-     "var_3m": -9.657999396161077,
-     "mm50": 337.8968,
-     "sobre_mm50": false,
-     "caida_max_52s": -24.203470502244052
-    },
-    "estado": "vigilar",
-    "explicacion": "Las noticias van a favor, pero el precio va en contra (está por debajo de su media de 50 sesiones). Espera a que el precio lo confirme."
-   },
-   {
     "id": "OOEA",
     "tema": "Petróleo (Brent)",
     "clase": "petroleo",
@@ -549,7 +444,7 @@
     "moneda": "USD",
     "ter": 0.49,
     "riesgo": "Muy volátil: puede moverse ±30 % en pocas semanas, y tras los picos por guerras suele devolver la subida (1990-91, 2022, 2025). Es un ETC sintético sobre futuros: si la curva está en contango pierde algo cada mes aunque el Brent no baje. No es UCITS.",
-    "senal": 3,
+    "senal": 5,
     "motivos": [
      {
       "evento": "Shock de oferta de petróleo / energía",
@@ -566,15 +461,15 @@
       "aporte": 3
      },
      {
-      "evento": "Guerra comercial / aranceles / sanciones",
-      "tipo": "aranceles_sanciones",
-      "intensidad": 3,
-      "impacto": -1,
-      "aporte": -3
-     },
-     {
       "evento": "Desescalada / alto el fuego / acuerdo comercial",
       "tipo": "desescalada_acuerdo",
+      "intensidad": 1,
+      "impacto": -1,
+      "aporte": -1
+     },
+     {
+      "evento": "Guerra comercial / aranceles / sanciones",
+      "tipo": "aranceles_sanciones",
       "intensidad": 1,
       "impacto": -1,
       "aporte": -1
@@ -591,16 +486,69 @@
     },
     "estado": "vigilar",
     "explicacion": "Las noticias van a favor, pero el precio va en contra (está por debajo de su media de 50 sesiones). Espera a que el precio lo confirme."
+   },
+   {
+    "id": "8PSG",
+    "tema": "Oro",
+    "clase": "oro",
+    "nombre": "Invesco Physical Gold ETC",
+    "isin": "IE00B579F325",
+    "yahoo": "8PSG.DE",
+    "moneda": "EUR",
+    "ter": 0.12,
+    "riesgo": "Puede pasar años sin subir; reacciona a tipos de interés reales y al dólar, no solo a las guerras.",
+    "senal": 4,
+    "motivos": [
+     {
+      "evento": "Conflicto militar / invasión / ataque entre estados",
+      "tipo": "conflicto_militar",
+      "intensidad": 3,
+      "impacto": 1,
+      "aporte": 3
+     },
+     {
+      "evento": "Shock de oferta de petróleo / energía",
+      "tipo": "shock_petroleo",
+      "intensidad": 2,
+      "impacto": 1,
+      "aporte": 2
+     },
+     {
+      "evento": "Desescalada / alto el fuego / acuerdo comercial",
+      "tipo": "desescalada_acuerdo",
+      "intensidad": 1,
+      "impacto": -1,
+      "aporte": -1
+     },
+     {
+      "evento": "Guerra comercial / aranceles / sanciones",
+      "tipo": "aranceles_sanciones",
+      "intensidad": 1,
+      "impacto": 1,
+      "aporte": 1
+     }
+    ],
+    "precio": {
+     "fecha": "2026-12-17",
+     "ultimo": 330.2,
+     "var_1m": -2.238274911183158,
+     "var_3m": -9.657999396161077,
+     "mm50": 337.8968,
+     "sobre_mm50": false,
+     "caida_max_52s": -24.203470502244052
+    },
+    "estado": "vigilar",
+    "explicacion": "Las noticias van a favor, pero el precio va en contra (está por debajo de su media de 50 sesiones). Espera a que el precio lo confirme."
    }
   ]
  },
  "gdelt": {
   "sanciones_aranceles": {
    "volumen_hoy": 0.6976,
-   "volumen_media_7d": 0.8724,
-   "ratio": 0.8,
+   "volumen_media_7d": 0.8814,
+   "ratio": 0.79,
    "tono_hoy": -1.03,
-   "tono_media_7d": 0.03
+   "tono_media_7d": -0.32
   }
  },
  "activos": {
@@ -840,7 +788,7 @@
    "nombre": "Euro Stoxx 50",
    "isin": null,
    "yahoo": "^STOXX50E",
-   "moneda": null
+   "moneda": "EUR"
   },
   "IBEX": {
    "fecha": "2026-12-18",
@@ -878,16 +826,16 @@
   },
   "BRENT": {
    "fecha": "2026-12-18",
-   "ultimo": 90.02,
-   "var_1d": 0.4,
-   "var_1m": -2.1,
-   "var_3m": -13.33,
-   "var_1a": 50.48,
-   "caida_max_52s": -23.94,
-   "mm200": 96.33,
+   "ultimo": 87.8,
+   "var_1d": -2.07,
+   "var_1m": -4.51,
+   "var_3m": -15.47,
+   "var_1a": 46.77,
+   "caida_max_52s": -25.81,
+   "mm200": 96.32,
    "sobre_mm200": false,
-   "pendiente_mm200": 1.96,
-   "vol_1m": 37.2,
+   "pendiente_mm200": 1.95,
+   "vol_1m": 37.75,
    "nombre": "Petróleo Brent (USD)",
    "isin": null,
    "yahoo": "BZ=F",
@@ -947,16 +895,184 @@
  },
  "titulares": [
   {
-   "titulo": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "titulo": "Dozens injured as Israel anti-government protests turn violent",
    "fuente": "BBC World",
    "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T05:13:33+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T05:48:41+00:00",
    "tipo": "geopolitica",
    "idioma": "en",
    "peso": 3,
-   "resumen": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "id": "145fca6c5390"
+   "resumen": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "id": "10f6534ba495"
+  },
+  {
+   "titulo": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T05:26:43+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "id": "81e1d5bfcda6"
+  },
+  {
+   "titulo": "Vance calls out hecklers as he's booed at conservative conference",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T04:15:07+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "id": "c9407dc34b15"
+  },
+  {
+   "titulo": "Serbia seeks international help to investigate factory explosion",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T02:00:53+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "id": "e405d1042250"
+  },
+  {
+   "titulo": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T01:15:27+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+   "id": "cc8b48304a2f"
+  },
+  {
+   "titulo": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T00:49:44+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+   "id": "6dee1bbd4d93"
+  },
+  {
+   "titulo": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T00:16:54+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+   "id": "c096077643ee"
+  },
+  {
+   "titulo": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T23:05:29+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "id": "091b06895b08"
+  },
+  {
+   "titulo": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T20:38:17+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "id": "dc4a988c2246"
+  },
+  {
+   "titulo": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T19:12:38+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "id": "e6596e093e59"
+  },
+  {
+   "titulo": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T19:07:20+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+   "id": "a9bc1f86820d"
+  },
+  {
+   "titulo": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T17:22:40+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "id": "c2597c437416"
+  },
+  {
+   "titulo": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T15:59:59+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+   "id": "e0c5c8f3cdce"
+  },
+  {
+   "titulo": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T13:01:23+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+   "id": "40cfe90c5243"
+  },
+  {
+   "titulo": "US says thousands of Somali refugees could be deported",
+   "fuente": "BBC World",
+   "fuente_id": "bbc_world",
+   "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T07:27:23+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 3,
+   "resumen": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "id": "04bad6770a82"
   },
   {
    "titulo": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -971,30 +1087,6 @@
    "id": "d50c7a987e3f"
   },
   {
-   "titulo": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T03:33:24+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-   "id": "4e74b24b9d48"
-  },
-  {
-   "titulo": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T03:10:23+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-   "id": "1a6b6fe02dca"
-  },
-  {
    "titulo": "How Tulum's 'barefoot-luxury' tourism boom went bust",
    "fuente": "BBC World",
    "fuente_id": "bbc_world",
@@ -1005,30 +1097,6 @@
    "peso": 3,
    "resumen": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
    "id": "fa4f22a60571"
-  },
-  {
-   "titulo": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T00:33:50+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-   "id": "f691288e08d9"
-  },
-  {
-   "titulo": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T00:28:59+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-   "id": "3d8313e6c89a"
   },
   {
    "titulo": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -1043,43 +1111,7 @@
    "id": "5cc0ae3e1b3b"
   },
   {
-   "titulo": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T00:12:39+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-   "id": "04b555ed2b9d"
-  },
-  {
-   "titulo": "A little boy's thank you letter takes this Indian film to Oscars",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T00:01:55+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-   "id": "59f9beefca39"
-  },
-  {
-   "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T23:54:54+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-   "id": "ce41eb94404f"
-  },
-  {
-   "titulo": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+   "titulo": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
    "fuente": "BBC World",
    "fuente_id": "bbc_world",
    "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
@@ -1088,585 +1120,501 @@
    "idioma": "en",
    "peso": 3,
    "resumen": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-   "id": "3c0f0cb3f74c"
+   "id": "67d66a1c473a"
   },
   {
-   "titulo": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T21:18:24+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-   "id": "f02187df7ef7"
-  },
-  {
-   "titulo": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T19:57:35+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-   "id": "76b64dd4cb6f"
-  },
-  {
-   "titulo": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T19:55:02+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "id": "01f3e1b697aa"
-  },
-  {
-   "titulo": "German states back commission to assess possible ban on far-right AfD",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T15:51:58+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-   "id": "aa6792dce039"
-  },
-  {
-   "titulo": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T14:21:37+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-   "id": "e2f4ebe02e36"
-  },
-  {
-   "titulo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "fuente": "Banco Central Europeo",
-   "fuente_id": "bce",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-   "fecha": "2026-12-18T14:00:00+00:00",
-   "tipo": "banco_central",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "",
-   "id": "ac7785814f31"
-  },
-  {
-   "titulo": "Justin Timberlake tells documentary he was abused as a toddler",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T12:49:23+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-   "id": "c29b1dffad13"
-  },
-  {
-   "titulo": "ECB wage tracker at 2.7% in 2027",
-   "fuente": "Banco Central Europeo",
-   "fuente_id": "bce",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-   "fecha": "2026-12-18T09:00:00+00:00",
-   "tipo": "banco_central",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "",
-   "id": "15e49d6f4d78"
-  },
-  {
-   "titulo": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T02:38:57+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-   "id": "f04b3413c76d"
-  },
-  {
-   "titulo": "Watch: Why is the US population growing at its lowest rate in history?",
-   "fuente": "BBC World",
-   "fuente_id": "bbc_world",
-   "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T22:41:04+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
-   "id": "5a223b7571f5"
-  },
-  {
-   "titulo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "fuente": "Reserva Federal",
-   "fuente_id": "fed",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "fecha": "2026-12-17T20:30:00+00:00",
-   "tipo": "banco_central",
-   "idioma": "en",
-   "peso": 3,
-   "resumen": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "id": "fd403543a9eb"
-  },
-  {
-   "titulo": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
-   "fuente": "France 24",
-   "fuente_id": "france24",
-   "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-   "fecha": "2026-12-19T07:29:50+00:00",
-   "tipo": "geopolitica",
+   "titulo": "Overnight Attack Suspends Train Traffic Across Crimean Bridge",
+   "fuente": "Kyiv Post",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wbTVZdzEtSXNiWXh1RWhJT1hBQTREQlliTmp6aFFucmhiM2dKOHdBSEIydlhMY0ZKakVyYTQzWXdsUEtJMWVwMDJUNA?oc=5",
+   "fecha": "2026-12-20T07:26:22+00:00",
+   "tipo": "agregador",
    "idioma": "en",
    "peso": 2,
-   "resumen": "France on Saturday braced for a fresh wave of protests, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest developments on the protests in France.",
-   "id": "4f3a3e20d055"
+   "resumen": "",
+   "id": "9d32179d9445"
   },
   {
-   "titulo": "Diaz scores to put Bayern back on the winning trail against Bremen",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
-   "fecha": "2026-12-19T07:24:33+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
-   "id": "1b9318912c18"
-  },
-  {
-   "titulo": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+   "titulo": "Australia's Home Affairs department hit in latest cyberattack",
    "fuente": "Deutsche Welle",
    "fuente_id": "dw",
-   "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf",
-   "fecha": "2026-12-19T07:24:00+00:00",
+   "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+   "fecha": "2026-12-20T07:13:00+00:00",
    "tipo": "geopolitica",
    "idioma": "en",
    "peso": 2,
-   "resumen": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
-   "id": "66227df2e2ad"
+   "resumen": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
+   "id": "f03dc208c403"
   },
   {
-   "titulo": "Is it still affordable to study in Bristol?",
-   "fuente": "BBC Business",
-   "fuente_id": "bbc_business",
-   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T07:20:07+00:00",
-   "tipo": "mercados",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Students explain how they cope with life one of the UK's least affordable places to rent.",
-   "id": "c0851b69a241"
-  },
-  {
-   "titulo": "UN extends peacekeeping mission in DR Congo for a year",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-   "fecha": "2026-12-19T07:17:08+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
-   "id": "d698658f99bf"
-  },
-  {
-   "titulo": "Jeffries sets Democrats' first 100 hours: Medicaid, tariffs, and Iran war in focus",
-   "fuente": "WPDE",
+   "titulo": "Russia loses 1,867 troops in war against Ukraine over 24 hours",
+   "fuente": "Ukrinform",
    "fuente_id": "gn_geo_en",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT19qOVlKTmRiemR3cXFEcWNfd3BnSEVTaDVQQjRJbV82Nml3Z3YyZ2VnYzJMdzJLZVJPU1IwRU9zNTA1eDMxaVZsd3hFR0tXN0xSRnQ4MU9RaXhoM3RKNTJzczByNVl5cS1KVkpMWUhBdGJjMkNsNnB1VEEwQndrLS1YeVNXUFZiV2xEaHhxc2VsUFdHR3N4Q1YxOFJ6U2g3YW40VXo5NlIzdTkwRFYtS3FkRQ?oc=5",
-   "fecha": "2026-12-19T07:16:21+00:00",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHVnY3FGdkYwS1dsbnpFNGEyVEwwMjc3NHFLU2IwWnV2ODAyRHNDUTFYaHJVX2ZObkNFdTlZMWFRUUZzY2JOdWl4aG8tZXpJRVZraWM4aXBkQ2hJbURLaUZLWGNOOGRlUTNONzNtQlNlU2FuZk5wQVZEZlNZdTNnWEpxZ055dXNWMDFrblFUeGgwdHhCNW14RTVRelJwNF9JNXd1RDZZUGlZVWZBeWpKT9IBtgFBVV95cUxQQzZ4YWk2N3gyUldnLUJJUHZZTGZPaUFVNTFocG1vU2tmOVl1RzhxSWdlTWxCMWtkMldFLXJkbFNKODV2VUxUNTdJMVJyM3JmUmpEdVZ1QjEyV3hvdEY0a1U0ZGxQV3F6SEdweURMdTliLWc4V3JndkZyZm5GWUxnbFFUVUJtaVVjVzZfczhpdEY2VkttOFRmNmV3bDcxTmxla1VPczNxalQ1aWxoN0NDTGV5T3VwZw?oc=5",
+   "fecha": "2026-12-20T07:03:00+00:00",
    "tipo": "agregador",
    "idioma": "en",
    "peso": 2,
    "resumen": "",
-   "id": "27570c5d83f0"
+   "id": "1c4f278bc896"
   },
   {
-   "titulo": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
-   "fecha": "2026-12-19T07:16:03+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-   "id": "7737f3d523de"
-  },
-  {
-   "titulo": "Oil Prices - 18-12-26",
-   "fuente": "Armenpress",
-   "fuente_id": "gn_oil_en",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xYkhpTXJCLWRNb1dxM1VNRS1pU2VFX3NnTFBhak5tQncySEFYVTl0QVdXNUlzWUN4QkFVQU9zOGNJZlNFWE9rNGk4LUVvREY2N0HSAVdBVV95cUxOTk1pZUJsSDF5d2hHS3luQl9HVjBGNVlMbkhsTlBkVlQ1ZVhxOFlFeHNnbV9Ya000YmFGZkgwS0ZJZ01sd3ZBOVptOS1ybjRhSkE1aVhldTQ?oc=5",
-   "fecha": "2026-12-19T07:16:00+00:00",
+   "titulo": "Las oportunidades en IA en Bolsa siguen firmes para 2027",
+   "fuente": "EL DECANO DE GUADALAJARA",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlnTkRoWHJSNmpHZ1dSNmlBU1lwQ0JZU09Ma295QkRiZDFhaUh6QTdxbFVmNS1KTlppblNiamQzWktjczVFcXRORXlnb0xnWGI0dWJCR2dmbnl6bURoZmJURndtNXY5eG1leG5fV1lmbVU3MWlSdWoxcFIwSnV1LXdmZUR0RHFjeUV4VkI3cjlmYWpmRW5uZ281UG95RXdDc1QyU1RtdzV1bzJHNmM4N1pR?oc=5",
+   "fecha": "2026-12-20T07:00:00+00:00",
    "tipo": "agregador",
-   "idioma": "en",
+   "idioma": "es",
    "peso": 2,
    "resumen": "",
-   "id": "2771a11094fc"
+   "id": "e79c5b336f9d"
   },
   {
-   "titulo": "Flat owners complain about 'unfair' service charges",
-   "fuente": "BBC Business",
-   "fuente_id": "bbc_business",
-   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T07:12:39+00:00",
-   "tipo": "mercados",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-   "id": "b5b4c83c0a10"
-  },
-  {
-   "titulo": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
-   "fuente": "Reuters",
-   "fuente_id": "gn_geo_en",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
-   "fecha": "2026-12-19T07:08:13+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "879143c425b8"
-  },
-  {
-   "titulo": "‘I just want my son’: Families of Indian miners reject compensation offer",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
-   "fecha": "2026-12-19T07:07:34+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
-   "id": "935077c413f6"
-  },
-  {
-   "titulo": "Oil Prices Rise as Iran Targets Ship-to-Ship Transfer Operations in Hormuz",
-   "fuente": "WANA News Agency",
-   "fuente_id": "gn_oil_en",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUF4Q1RkaWlvSXZnU2FiZ3lKcmU4OXJiZE9XMllvSFJzTGo1MEt0NDhXUFhUSzZpUHRNY2ZiTmlvaU03LTBreGVJeWdNVzZZQXFWaThqc0ZmTGxveFVXd1ZsbmhqQ21HeTdxRVoyUElMb0E4SHVZZWt2Z3JrNURlX0RWNEpKTEJLaUNYYnl2T2hpenNRQUh5Y2pR?oc=5",
-   "fecha": "2026-12-19T07:06:44+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "edd7d42ab7a8"
-  },
-  {
-   "titulo": "Trump administration moves to deport 4,400 Somali refugees",
-   "fuente": "Deutsche Welle",
-   "fuente_id": "dw",
-   "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
-   "fecha": "2026-12-19T07:00:00+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\"",
-   "id": "6fa59d9ccc64"
-  },
-  {
-   "titulo": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
-   "fecha": "2026-12-19T06:52:02+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
-   "id": "e827d857bfa2"
-  },
-  {
-   "titulo": "Pentagon task force called for war colleges to study Trump’s political foes",
-   "fuente": "The Washington Post",
-   "fuente_id": "gn_geo_en",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJTallmRjNORUZkZEVZZTh5OUYwZzRGSmNZcThnWThGUHJOWHBnbEg1U2hkcmxNclg5dXlHN0RyYm1wMTN6Q1EyTG9PS195WllBTEg0cnV0WEhrZ1E0NUItaXF1V0xGc0NXTlZQUVhFYlJiUzlaQ2syd0d2VjdJQVBIdFNJSEoxSkdPN2ZMTEEyOFBVdkQw?oc=5",
-   "fecha": "2026-12-19T06:45:10+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "2f2588df9224"
-  },
-  {
-   "titulo": "Oil tanker hits naval mine east of Hormuz Strait, Iranian military says",
-   "fuente": "AzerNews",
-   "fuente_id": "gn_oil_en",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Valdwam1MeWgyNjZxTjdJSmMwYzhfWmVOdVRaREhiVzljY05XZXZHLWZDZmhsYUcxT3FIMlpNUzlEWVFybk5CdUsxaUNSNnEwekd2eQ?oc=5",
-   "fecha": "2026-12-19T06:42:00+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "a72a9cb3733f"
-  },
-  {
-   "titulo": "What's your total Christmas present spend?",
-   "fuente": "BBC Business",
-   "fuente_id": "bbc_business",
-   "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-19T06:39:30+00:00",
-   "tipo": "mercados",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
-   "id": "e2e5cd5b9113"
-  },
-  {
-   "titulo": "Hull City under investigation by regulator over stadium security disclosure",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-   "fecha": "2026-12-19T06:32:13+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-   "id": "5ed983e8dd45"
-  },
-  {
-   "titulo": "U.S. stocks rally to finish of best 3-day stretch since 2 Aprils ago",
+   "titulo": "Kids Markets organization hosts 1st Dubuque event",
    "fuente": "TelegraphHerald.com",
    "fuente_id": "gn_markets_en",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1dZWUxsNElxYXBBUV93NDJmSHZzcHFPbFhreGZjYWhfWk54NUdJWnRkR25Pajc3d3ZwYjh1d0NZWXNjYWx2X2VfeFlLVFA4NG8wVHo0X1VtSDgyV2NFODl5Nnd6cEdCbHFXNHRXcnI3Y2dZRmt4S0F4cXhmc28zdWk3Q3FPTHlNaEVOTVlRS2U0Q3pWUnMtbA?oc=5",
-   "fecha": "2026-12-19T06:30:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakxXUzdkS21JOXZXd0xBajI3MDFMLXE4em45dVBkS2NUQXlEbXlPd3BBNDh0OEs0ZU5Pd2E2cWhXalNSWmc4Vi1Kc1hCUDIxR0x2b3czSTdlVFk4Mmcxa280clVtUGN5Wkx1aE03alR4Sm1LQnFFQjNuYmNzVGpCalN1M1JDcVlPUUJTMGVMYw?oc=5",
+   "fecha": "2026-12-20T07:00:00+00:00",
    "tipo": "agregador",
    "idioma": "en",
    "peso": 2,
    "resumen": "",
-   "id": "ff7a235c19c1"
+   "id": "7c4c56cad489"
   },
   {
-   "titulo": "Oil Tanker Catches Fire After Striking Mine East of Strait of Hormuz, Iran’s Navy Says: how 11 outlets framed it",
-   "fuente": "NewsCord",
-   "fuente_id": "gn_oil_en",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeXZPTXdXeHlYQ0p3YTdPNTh6ZmZtZlhDTVp0dF9DbGJuRVFRNk5fNmE5bXRicTJtVGRXdEhLQmJxc1NWSVEwMmltQl9uaTF5TjNrQkswS1RxYWU5M284TV9ZR0Y4X3RxY1oxNEcxTU54Ukg5RGRBYUtYWV92amxwMVhQM1RTaGJHWFF4cXFOM2ZYZUt6NGdhNGppaHlNVS1kMGlxNzVxZEhWVGdZZGsyMW9HeFFzOEFQSnBUcmVicFZEby12NGdYNzAtNUxvMnJZZ2NaR3VLVXdxZGNQS1pSNy02dTNVZUU5?oc=5",
-   "fecha": "2026-12-19T06:21:00+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "45fdb7676503"
-  },
-  {
-   "titulo": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+   "titulo": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
    "fuente": "Al Jazeera",
    "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
-   "fecha": "2026-12-19T06:19:27+00:00",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+   "fecha": "2026-12-20T06:59:54+00:00",
    "tipo": "geopolitica",
    "idioma": "en",
    "peso": 2,
-   "resumen": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
-   "id": "b26bc4a94276"
+   "resumen": "Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.",
+   "id": "01645828f73b"
   },
   {
-   "titulo": "Kuwait’s refining strategy faces the Strait of Hormuz test",
-   "fuente": "Al Majalla",
+   "titulo": "Africa is not poor, but much of its wealth goes uncounted",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+   "fecha": "2026-12-20T06:58:01+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
+   "id": "e2300264cd4c"
+  },
+  {
+   "titulo": "Mexico’s Zapatistas join march for the country’s disappeared",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+   "fecha": "2026-12-20T06:57:25+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
+   "id": "c2c511490cc7"
+  },
+  {
+   "titulo": "Pezeshkian: Iran Will Develop Alternative Routes for Oil Exports",
+   "fuente": "WANA News Agency",
    "fuente_id": "gn_oil_en",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUZ4SFNJS2hGV3pNeGVGNktpUVUycmI5TmtvdlJZOEFfU1gwaTdybXQ3ZmlRVnVZbG9SQnlQOXVIWmpQYzY3ekl1VWMwcDBDYmVkZERsOFR5OHg2elZzcnBkRE52SFVrdEJtVVFYVG9YOGdGaEVyNlA2YTVTWkNLeTEyRl9YQlFHcGc3M3Q0bWl6dWZYNFoyS19zaXRGNDhiazlxZEJBRzJhY2dOR3U0cQ?oc=5",
-   "fecha": "2026-12-19T06:01:20+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHdvTndORkJfNGlMdWhJQmwyaXB6RU05VU90bzFueGJ0eHA5SUhrSDZndVZWVlYwMDdTQWNRVkRoNzEzRlFwOEM3RS1TaXpTWjR6RjBSOW13TDhwN0JrRkFkcmtPR3hUa0pJMEtyZWtxYmlhOUpUTi0zb0xKSjVNbFB3emI1d3hjbXQ4?oc=5",
+   "fecha": "2026-12-20T06:49:27+00:00",
    "tipo": "agregador",
    "idioma": "en",
    "peso": 2,
    "resumen": "",
-   "id": "7ffbcec8f59e"
+   "id": "5d80390655cd"
   },
   {
-   "titulo": "Several dead and many missing after floods in Ecuador",
+   "titulo": "The food banks relieving Christmas anxiety",
+   "fuente": "BBC Business",
+   "fuente_id": "bbc_business",
+   "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T06:47:12+00:00",
+   "tipo": "mercados",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+   "id": "d602f14a520f"
+  },
+  {
+   "titulo": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
    "fuente": "France 24",
    "fuente_id": "france24",
-   "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
-   "fecha": "2026-12-19T05:58:46+00:00",
+   "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
+   "fecha": "2026-12-20T06:45:19+00:00",
    "tipo": "geopolitica",
    "idioma": "en",
    "peso": 2,
-   "resumen": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare national state of emergency.",
-   "id": "289f653c5e62"
+   "resumen": "Ukraine has targeted the bridge from Russia to the annexed peninsula of Crimea for the second time in three days, the territory's Moscow-installed leader said on Sunday, reporting a barrage of more than 200 drones and missiles that brought trains to a halt. The key link to Russia was already damaged",
+   "id": "f9d22a8ef3be"
   },
   {
-   "titulo": "El valor que coinciden en recomendar Bank of America y Goldman Sachs con un gran potencial en bolsa",
-   "fuente": "Estrategias de Inversión",
-   "fuente_id": "gn_mercados_es",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTFRzQ09iNEpXb0dGcXFXSG5KR081UGFnQ1VzVk1mTmM5Mld6UnBKMXRDRWdEaHhFd1NLSlE5WE51VzdMb1Q0SEVDaXNwMEZXSTc4bGxRVXdSbUdJMXlRMTZDeTl6SGt4TE40OHhSVzI5VUhmR1RnVzVsbTdTcTdmbFR4LUdiRnNwUk4zZFhoWUlTYnVBY2p5emh4X2F1VHlacEtFdTl4UDR5akY1UUVOVWREVHhxMnBpbzJXbEJXQmppbDhQRWVnbExhRkF6TEhnS29ZenJDQ09KdVHSAacBQVVfeXFMT2FsXzFFQ0ZBWnlKQnRIaXlJOFZkUG1ielhZZWhIeGhfZWpwdkFUWDgtRngzbXoyUlZqLU8yTUF5TUZsLUVSOHlnbDFSNzFKRnJ6UmFaRXVMMkhQUXdhQVYxN0Rqc0twSVlKYUZrdWpyd2lTcGJROGVFUTJDbGFoQ1ZMZlItU3lsbFR4SVVidXlhTXJLVFhEbFJYbzd0X1BHOTZvLTFoSGM?oc=5",
-   "fecha": "2026-12-19T05:50:00+00:00",
-   "tipo": "agregador",
-   "idioma": "es",
-   "peso": 2,
-   "resumen": "",
-   "id": "6342e78179c9"
-  },
-  {
-   "titulo": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
-   "fecha": "2026-12-19T05:45:38+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.",
-   "id": "1e152d71aed9"
-  },
-  {
-   "titulo": "The 10 best (and worst) job markets in the US",
-   "fuente": "NewsNation",
-   "fuente_id": "gn_markets_en",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1N1VGVmFtYnBJek84dUZ1MHpNTHktMjFWWTZzZjZ5d1NRU1ozTmdpakRoR1JyeDFlVWx6SUtSbTE5SWlDTDMwS1FHcHFfTlhBWjNuNEpmSWpQOG82LXpuVzhJM1c4ZXUzZzU4Nm14VdIBdEFVX3lxTE5QYkd1cll6RHV2SmxIUlpHOWFob1BQUTBYSEN3bncxbkE1d2JQMkJMa09La1BvcjNaZ0VtbkNJZFdhREM4TTlCUGxBRGpvd2EzX0syV01lcHpiRDlkRy14OFdmN00xN19ZeGcxYnZLZ183cUx3?oc=5",
-   "fecha": "2026-12-19T05:43:40+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "88e9255fd35f"
-  },
-  {
-   "titulo": "World August Oil Production Drops",
-   "fuente": "Seeking Alpha",
-   "fuente_id": "gn_oil_en",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EVnFtdXJvNGxFeVRmTGt5dVNFeWdYdmJjRUdxcURxakNCWmdSamFodEJuSWl0TXhWY0VQdVhCZFlBZ2l2ZjRWa1BZQ0ZTeGd1SWxsTnY0V2JqdjFILXlBVkNPQ1htT1NGVnR5VzBCNVFiVEZtc1NDd2lUbnZjclE?oc=5",
-   "fecha": "2026-12-19T05:35:00+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "5eea1c15c596"
-  },
-  {
-   "titulo": "Your Saturday, Dec. 19 Guide: Five things to do in the Oil City",
-   "fuente": "Oil City News",
-   "fuente_id": "gn_oil_en",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOelJvdTZpMHROaS1kNWM1dlN4VGVvVVg1clV1SE9tNXJBclJlRVY3UXp3Q1JsTGIzZnltN2hXaTR4U1NqbzlNSmxabUU2Ry1iUXJrSHRHY3N5cGpONjdoS1NTd1oxUzVSRWtkRE1HQW1Kck1nMzQzZTVKdmVJV3Zrci1LSnZXTktVVzBhUC1FVU1nS1BEMlROVm01SU1OR2FCZEJsa0RzT1VCTGRSNUhB?oc=5",
-   "fecha": "2026-12-19T05:31:29+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "318cd7f7ea82"
-  },
-  {
-   "titulo": "Anthropic cumple un mes en Bolsa con una subida superior al 80% y una valoración que supera ya los 2 billones de dólares",
-   "fuente": "Business Insider España",
-   "fuente_id": "gn_mercados_es",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQVBNNmtJZE5RT2FjYWJ3dXZpWnpyNW93LTZha1BsYy1vTkxlT0NJV0hIRk5Za05mTTZpOXBPcmNZNHhIYW4ybTVUZTh6cUl0NXR0MXUxLXdHaVI3b29NZDN6ckdmWW9MLTdZU1dfZkgyQWNQclhoYmpXbGh1MnZXbF9uMEdxYlItSWFpMkl3MmV4V1psRHBzR19abU50M0hwMjdfSzYxWlBrOVpzY2FQd3ViV0swTHpsREE5QWxGUW1nMmdjSGZnZ3JUNEItWkFTTU91a2dsOXZkMkRHcnlpSktFWXVLUQ?oc=5",
-   "fecha": "2026-12-19T05:30:00+00:00",
-   "tipo": "agregador",
-   "idioma": "es",
-   "peso": 2,
-   "resumen": "",
-   "id": "54a326af1fb0"
-  },
-  {
-   "titulo": "3 Big Questions Shaping Global Markets In 2027",
-   "fuente": "Seeking Alpha",
-   "fuente_id": "gn_markets_en",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVVCbFVqQWpvUFp6V0Qwbng3UTdia3l5S0c0SjZScVpjdlJNUUFsMzBUZDlHblI5Vk1zX0N6SVR1NElSSXRjUmdEcHFON3dqVE9iNHR2Z0Y1Tjd1OWdVM0pTcmZqUUtIcWFCcnpSX00tdnpKX1VUTVl3cDVRQVVGXzJMbmZIeFI4enI1ZHRoa3o?oc=5",
-   "fecha": "2026-12-19T05:30:00+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "af1f0f7c6183"
-  },
-  {
-   "titulo": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival",
-   "fuente": "EEAS",
-   "fuente_id": "gn_geo_en",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTYxNWI5ZEFhTGtSRTZua3REbEw5T3Q1aklhLTBiNWVHX1FSM2hlbVZrUGJhLVVYOUFxTjZ3dWkycmc3WTlkMnZ6SUdOMjJETFZwdEV6SnlUSThCa0xQRjdNOWFKb1NTODdpZzVEVHFzck9OYkgwTUZJMXZKRmxWclJqTGViblZUT3dvelZZRUFYcXZUSHhHVXhwVFAwdzRUY0E1Ulg0emViZGZlODFXWU5lQUpGQVFVbmEwcQ?oc=5",
-   "fecha": "2026-12-19T05:27:07+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "ccb4f23b7381"
-  },
-  {
-   "titulo": "Putin Pours Record Sums Into War as Russia’s Economy Sputters, Testing Trump’s Peace Push",
-   "fuente": "The Cipher Brief",
-   "fuente_id": "gn_geo_en",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0REWlRzbEFfSUdBeWtPTjZFTTNpTDEtcWhyYmhfMkxGWU9CSVdzTFkxZjV6N25ZUTRRamZldWdRS21wR0p2bDJnNDBYQTM1MHBUR0c5WFFWN1hkSktMLVdDYllUcU1WRjdSeFVQM0FUbTliRFQydGt1S1ZueWNuUnktU19xazlCdDZucHpjMGJLWkxtaVU1VG53T2xidGRpeEhxbXR5S05zM2w3YS1DaEVndGFRdmla?oc=5",
-   "fecha": "2026-12-19T05:25:55+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "0cfe7c0cf124"
-  },
-  {
-   "titulo": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-   "fecha": "2026-12-19T05:22:54+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-   "id": "8d0be6e02420"
-  },
-  {
-   "titulo": "Hegseth casts himself apart from ‘boring’ conservatives",
-   "fuente": "Al Jazeera",
-   "fuente_id": "aljazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-   "fecha": "2026-12-19T05:20:28+00:00",
-   "tipo": "geopolitica",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
-   "id": "988919363125"
-  },
-  {
-   "titulo": "Introduction to Private Markets",
-   "fuente": "BlackRock",
-   "fuente_id": "gn_markets_en",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkRXcVZBV3lUcUw2Z3ZvN04ycjExVmUyUFlUd1BaY09zOVhPd1hCb1NwM29VazdOZjBCNWpGOWxVQVUtdS1IeEJqTGlOcXNiaUx2RC1xWFp1b3NnU0ZXYUd2QWVpUl9WcjJtdmhSVzdIanhlM0dYajlvUWg4b3g3SEtIc293VkloNnV4RXFMS1VIMDBpeUhGWjRfWXFSQzBtZlFaR3F5M1BseTU4b2Zj?oc=5",
-   "fecha": "2026-12-19T05:19:11+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "7cfa5effd6bc"
-  },
-  {
-   "titulo": "3 Financial Stocks Where Higher Rates Could Reshape Cash Management Fees",
-   "fuente": "Yahoo Finance",
-   "fuente_id": "gn_markets_en",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUdfdU05Tlp1NjRvdzFNVUV1dG9EbmljbVBRYllzTXFVeEZCMTEwbDF4NWZnSkpSM1kzVGZwb3AwWVVDQzN5WklubUM1NlB0cUhTX0xFLU5RdTlvQlNDRHlVRWRiQXdzblVmVWlnZDNDZlBaVmZRa0tfVjc3V0F0Mzkwa3dyY0JsdGtFUXFUVFZNc3lsNUVabVlOb2g?oc=5",
-   "fecha": "2026-12-19T05:13:00+00:00",
-   "tipo": "agregador",
-   "idioma": "en",
-   "peso": 2,
-   "resumen": "",
-   "id": "0cc915acb16c"
-  },
-  {
-   "titulo": "'La Cartera' saca un 15% en Amadeus y fija un precio de recompra en los 57,5 euros",
+   "titulo": "El 56% de los fondos activos de renta fija gana dinero en el peor año de los bonos desde 2022",
    "fuente": "El Economista",
    "fuente_id": "gn_mercados_es",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdU45a2tmcXFGX29QZUlSVEJRbVVXdUw4WHVTRTdtRHd5cDRPUDFDWFlqSThUVUhoTk1EWHA1c1JVUnBGblRpZ05CQS1UcU05aEdxOGVLVFpfN2RjZTNiZXdRMlVTZkY5OEFUQUZRdVloRE03N0dhTjgxNkN2UjJYa0xFa05VQk1MNUxIM1YtU01FcUZhRUVFa1VDSnJtMGZmakJpcWZQU0ladzhhMmtqd0ZieWhuNGY2VWs5b3owSk5rUTBLbXRkVXZlMXF6QnUyOGlRa05hT1dvUWRGYVE0ZHU5cWhvRGdnVFBDRTFB0gHYAUFVX3lxTE9hMXFOa0UwSmJ0Vy1mc1NQTmRLcDl1V19HOG1fVTI5WUFVZkdMaFctdFBhUTBaeEUxUXVoN0xwdnhSYWlVdWlDVnVqbk1zM0Y1YktXODltS0VEaF9vUHhud0hPV3U5WGtteUxpYzVlR2ZwU3ZXUzQ3UjV1elFiY3NJdXlCb2ltLVp2R3NKU25lTzAtZnZBS0hfU3ltX3JKZWM1N3RxUU53ODlNTWRRb1hENXNCWWFTSzc4azJicXhLUnlzVWYyU0pIZDZtQVhjakp5Ul9TOHhmUQ?oc=5",
-   "fecha": "2026-12-19T05:10:41+00:00",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVNfc2dmWmVHY2V0NkFibFgyamJiYjBlOXNZOTdvck16dXNOR3cwcUFzbnFuVWJrSFdmOFdxTENQenhxVGVzQkNwcU5RTUtIa1JwaHlWUTZHeDhiSkpLRU1ZS2ptaWs1c1ZOMjBZanBPZDNsNTdCX0lVY004VmhFYTlJcUJ0SjZTam1SSVhmMWVQSlQzSnliRmRraVpDMllZcTUxUWd4ODJsSEc2ejlERzU0SXgwLUZ0WUxGcGtyZXIzZHE4alBPZjVaUVMwNFZXR0RWdXJpNWtQTUtGams4LVo5cWVEYkNWc1l2NkNiZTFpMU1nQXJUZFQ1WkphOVE50gHrAUFVX3lxTFBLbk1lVUNBekVxZlZNMUVQWHBLbHFOaGpyX2UwQngxQi1SaTNTOFgzYTVLYkgzUjdzbThvTkpGSWd5RDZKUlktdmtYcWpkYWk0STBxN2RhOGM5TFl1elpnd19lX1JyTlBQSkFYZFNDMnE2NkNzYWpKQlZPcnZOUkhlWHZ3NkZ2Zlp2WFFlc2Ztd05ZUHdqYkpmWlcwcXphT2FFRkdnRVNLaWdEWVoyYkVMMEFKcnNWWVdUdWtuTi1rTy04bDFtTm5tV2J2cXRDZTZNbFRFSFpQSG5BS3ZQX20wcndqQzl2aVRxTkk?oc=5",
+   "fecha": "2026-12-20T06:45:01+00:00",
    "tipo": "agregador",
    "idioma": "es",
    "peso": 2,
    "resumen": "",
-   "id": "fe0fc0e1dc0e"
+   "id": "de8ad7b4b1b6"
+  },
+  {
+   "titulo": "India news: Army divers join rescue efforts at coal mine",
+   "fuente": "Deutsche Welle",
+   "fuente_id": "dw",
+   "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
+   "fecha": "2026-12-20T06:45:00+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
+   "id": "f44ee83969c7"
+  },
+  {
+   "titulo": "Claws Around Crimea, Defeating Russia and Japan’s Defence Example in the Pacific",
+   "fuente": "Futura Doctrina | Mick Ryan",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtTy1XUEpKTWRsZkFQcnNfOUFXdWRMUklfa1BBSVBYRHpmamhVN0h3VWowRnBaZkxsZW1hVWxYS1dReUk5NDdXRzVvdUJGc1VwODJab1hvdXlEUHEzc1I5Y0E0NXhrWFNaYnhMekt2Q0hwRjUxUWpN?oc=5",
+   "fecha": "2026-12-20T06:32:41+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "c7946ddcec86"
+  },
+  {
+   "titulo": "Schlichenmeyer: ‘Countdown’ a World War II buff’s dream",
+   "fuente": "TelegraphHerald.com",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzB6RThhWTVUNTRpajhnNmdNVTNKRWowdXl3aWJfLXcwbFVpZlFEQ3VNYnZWTGU1RkdmMHJjYUUxb1dHc2tTZFZWRmRHN1d5Z3hVdlBIbmZ5ODFJWGNGVjlxT1BGQVlYZUNDNlo4WGtDbWswdlR0ajBPUjdBVzMwWko2R3AyNHppcndhN3BEZEV2LW9xemNLUzBZRQ?oc=5",
+   "fecha": "2026-12-20T06:30:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "2020265b5481"
+  },
+  {
+   "titulo": "Heavy rain triggers powerful mudslide in Ecuador",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+   "fecha": "2026-12-20T06:26:42+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+   "id": "3a127b0a4ce2"
+  },
+  {
+   "titulo": "China fuel oil imports soften in November while exports for bunkering fall",
+   "fuente": "TradingView",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRUE1amkwV2w5bkRqSnQ1MUFYUXNuOE01MkxTQXdESXVwR3B0M25UczFIWTZoOUZ3T2FLVU1WSTB6VEU1a1F3RUJZTlV6VHh3X3N5cEZjdnk4UGE1SERGUFp6QUJGWmdKR2UzMzd2MmgwaTdtbWxEblh6czBBQkh5TDlXT29wTEtGU1BuRzduTnVzYVlqNHA4bmN5QW5NUnRTYXZIN3duZmxHSDJRcXozRkhSZElwRnRiOWttc0tESGlJdU9jaEtWZnhEYnVLWVhfRE1XMlBWTHhRak1S?oc=5",
+   "fecha": "2026-12-20T06:24:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "58dc74d339f2"
+  },
+  {
+   "titulo": "'No more American blood for Israel’: Vance gets backlash from Republicans at AmericaFest - analysis",
+   "fuente": "The Jerusalem Post",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TmwzdTYwR0xUcnI3am44akJqNFU5d2VnMG1TQVV3VHU3Y3lyUWJOTEljeVhkT1dlbjE5TnY1MW91YkxUNzlscUhiNE9QYTJTZGtGaUo0ME9KVjZ0TXBrU09IVnQ?oc=5",
+   "fecha": "2026-12-20T06:20:38+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "86acefb7b13b"
+  },
+  {
+   "titulo": "Diagonal Therapeutics, respaldada por Sanofi, prepara su salida a bolsa en Estados Unidos",
+   "fuente": "MarketScreener España",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRTJPbzhDWDBhUFZEZnVFRG5lZW4tYUlLbWt6WHVveXV3cEsyQzN3SWFJR0xGdUJUUm94RWdfTkY5RkdtSm9CRkZpT1dOMmlGbjRZMkprbWdSUWxESld6UjBfTU9LN29SZGUycHMxaWgtRkVOeHRNc2hDZk9zVnVtbkx5ZFMzU0NDU1pUNVFObkxNT0VvTng5VXZpOHdJS20wVnRzUUJ6UGFrZTJQbVBTb0haVmNVMHFPZk9GNDVHMkJUYzNjWGdfUzQ2UWlUNWhpZ3gwSkpjS1NoZGc?oc=5",
+   "fecha": "2026-12-20T06:17:14+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "7e4b91d00bfb"
+  },
+  {
+   "titulo": "CAF, Acciona y Paychex, entre los valores que pueden mover la bolsa en la semana de Navidad",
+   "fuente": "El Boletín",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTFg3N0l2ems3R0xJY3FFcTZ5bVBmdXpfUVZMN1AxcjlBSDNRZ0FkemxqZVhDY2p5TTVIUV9pbXJVVWpaVmJwcjNYTWRKNEJGdTdseXJlOUZhZlkwdWNFcnFLbzQ3dXJXaDZiLUJ0Y2Ytckgxa0xyZjNBbFMxRmxZNEY0MHNRZnFhVXdGTl96d2xacl9WTURLY2RnOTJxMXZIWTZJUUM2YjZPaWhQclJ6a0hHeWd1Vk3SAbwBQVVfeXFMTndUYS1ZbzFJMENFV0pMTWFKYldkdFRYc1pGZ05DZGU2emJPYUpSLVhqSTBLSlZBYmpySldMb3A3dnF6TnYxelU1anhydjNtQTBXd2FTd09ac0FJN3JyeC1ONHNGcXJEMExmSm9tQnc5amN0cTN0SXhkZm1RY2FfcTF5N1pOcXcxMmZveFMxVnVtYjM0bklua3p6ekJpVUpWNmZfVlNJTE9mc3c4MEtLYllfa2ZpUmRoV3Z0cHA?oc=5",
+   "fecha": "2026-12-20T06:15:55+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "8ec50689dac9"
+  },
+  {
+   "titulo": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch",
+   "fuente": "Yahoo Finance",
+   "fuente_id": "gn_markets_en",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2V6Rm9lVnI1eGxPekozcXJHeF91d215MlB3ampyVUN1MGhQRDZPaG5pYnN1TlZkMV9sNGdQSnp5X2ZrcEZCTFVDS1VCR0NoNko0ZW45S1hsMWljUTdUeTN6RlRhT3gyWHNwODRwcjR1cXJtR2V6S1I3WmE1WXhtd2FjaVpZUGxNakRRNW1CLXBia1FmbF9z?oc=5",
+   "fecha": "2026-12-20T06:13:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "374ae1aa1324"
+  },
+  {
+   "titulo": "Los mercados guipuzcoanos se llenan de encargos con el precio del pescado disparado",
+   "fuente": "El Diario Vasco",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaC1xQjVKMEVGc0VVSEduMlF2d3FkTWgzS1hVYTF3WjNndHYzd3JsU3I0bVcxcEd1MDJxandMQkpfRGtsYlVEOEhPdmZKZFZBYUxrcFJMREY3WU83d0pTRkpLUXJOekRkV2ZRODR3Y1pTU0hsdGdDd3VBbTZvMW8ySWY3WC1sUFVPMm8xY3lZUU04YWJlaU42Z05xVmRzcERVZFh4enBCZWVLaUU2NmZ0d3hUVUNmUUVTS2xCcHg4MNIBxAFBVV95cUxNaWkyUWw3b2tSRHpocjFQUFo3YU5BT3YyRWp4QlEwa0dUQWM0NUQzd0tYVXRwWXRsV3ExMUozNjZaT0MtTzlSTnFhRWM1UWNuRTc4NmNjXzIxQ3pEb18tRHVZd3pwTktGeV9RaFRpUGozZHQxTEg4dW1xMlRVdG4xRXBMYjZ4TjlQSGtIZnpHRnpnZXROQXEzX2NyNEpVeGtJX0NXNWF3dFdETl92aGxDWjdMZ01QZEgtUWxFT2pwMC1DR0NR?oc=5",
+   "fecha": "2026-12-20T06:07:23+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "32f3ce32e1e2"
+  },
+  {
+   "titulo": "La viñeta del domingo",
+   "fuente": "El Periódico Extremadura",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlFJcm9YRVNKckxmMUE0MnJ5eVRQQ2YyY21rN2RhT2ZLNk1mQV9NMVNwUUZOX3BlQWNUS2VSUHV4UkJQalF1ZGZoUmJtNzhiNTh5MXZMTDNSaVdkNzBLRVVHQVRBN3JQX29tMnZhSXhSV1pRLUh6THY4bDJkbUU4T3dMUkdyOG1sTzVISV9OdzZJd1JJS1E?oc=5",
+   "fecha": "2026-12-20T06:00:16+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "0bc55d20e79c"
+  },
+  {
+   "titulo": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+   "fuente": "The Herald Journal",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR2hGdC1FOUxrVzdTTl9jUlFoTHFaSnNvY1VuNl82eVcweThDc3FWYzJnaGtfTWVMQWV1VjZ2cEpTSjhfVmR5UGZ4UGNXYVE3VGNOZllyZ05BbDZlUy1YcExOMTczbGJaLTRyTEJoZ1NoVEI4YmJmSmZlY1dMa0FIUS1mVXNDYXNIcU1JVmFEU3haZk10MmVwcklVb3JJTmRTVTBrdElhRndGd1FwSm1rT1c1bFBYOTVBcmcxbEJOcW1FcExGRVFHYkhZUGNTaEZIOUlLbG1yWUM0Nk9GcjRiWDRNb2FuWm9fdVpwZWZiYjl6aGhaa2xSdQ?oc=5",
+   "fecha": "2026-12-20T06:00:08+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "a0ea21c2c189"
+  },
+  {
+   "titulo": "Neither at war nor at peace, NATO weighs security needs",
+   "fuente": "The Journal Gazette",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdmozV3pxUGtsYkJUa1Fqb2V1Y05kOXN5cm1vNDZTdFphMV84M0pnS0N1SWdLXzNaM0w3NGpFenhRdzdMeVB1Q0FNTm02NFM3Wkk5WGlBOW0yWWQ0Sl9CZy01ZVhVSGh4a1ZveHdEX3o2UUF2QU1jaGZqelltWm5hdk9venhjQnBsS1NmTVhRdGhhS3lOMGVSc29Cejg4czZ4X3RfVG1UcVNkbGRaRzYtQlo4MUpicmt3SC1rMjJGbmVDNU5UbWlmdzViVk5qbDllWnpNZUVmY2x5Y21GeWZV?oc=5",
+   "fecha": "2026-12-20T06:00:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "da2d35656a4f"
+  },
+  {
+   "titulo": "Ukraine War, Day 1,760: Russia Behind Blast at Serbia Defense Plant — US Intelligence",
+   "fuente": "EA WorldView",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0RJeHpsel9BRXNQdWE5Z3AtcTJ2Umc0eFNSYncwbzlZdDVvQldmbXJ6cFhGQUFOMS1US2lYRnVoTS1rUnBqTXlzM2phLThPZmwzalZBbGZ5SHVYRFBPYXg3SnVhR1l6b0RQZ3Z5YUtLR1dJMmVGcEtQN08wNWktX01nYnZSNXc5eWlfdFpFcVNnTHpQdXdDWWtHZzFxSzVlMl9zc3ZiNA?oc=5",
+   "fecha": "2026-12-20T05:54:59+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "79db82eda741"
+  },
+  {
+   "titulo": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio",
+   "fuente": "BusinessLine",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWFJaUk1KRlllclo3TVVweUk3MHFCS2d4WHBBX0k1dlJLUzVtQ2Vvb3JQVERXQ2tHZV9aeWFfV184RmhQWVJPNjFGX0V0bE5HeTRxaDVvRU1SX1ZfeUR0ZFVDUkt2bDBtYXp6RWQxZzl6bUhEY3paN1hyZl9IdHNlSTRrZDM5X1U4YTZmbk1DeVBGMm9wanBiRUFpRVVyUEJnUGhVNGU2blpTcDhJM2tXZ0lWUDFISW5Eam9jM1JBTXYtOUtrWEZUTEZ2cng4ZTJtVzFCVEQ2VDluMUdSQ09iSkpzYlA1ak5PelJybzZZRmVxUTBQeGdZcURFdWJ6N2pzWjBDVdIBiwJBVV95cUxObGt3MGxHYmg5VEhodWtCQnk2M0ZnNmRwanFrZGZrUGtwaUVpUEVydTNvM0hMYVI2R3JBdk04MERXVzlvXzhrdjNUOGhXd3VzeVFqZ0piTV90TllPNzBGdjBwT1RaWHR5dXZ5NkNhZXREd0tTczEwVDB6b1REci1RRkpiaXp6RU5hOTVHOXFzY1Zlc0g5azhKZmdibmRaV2ZlX0Y4VzV4cnd0R0J4WUY2RDNPeEt5XzZIUkZkNUVFVXloZk8zT19BZE9aOWt5anFUdzZMa0VIR2hBYXRpRmViMXhLdFdLeHhJSDc1WjJqZWY2VEdCbXRLcVJQU19mTHlnVHJ3eWRzMlZJZEU?oc=5",
+   "fecha": "2026-12-20T05:52:55+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "0900e0a985c2"
+  },
+  {
+   "titulo": "Brent Vigen after Montana State’s FCS semifinal win over Stephen F. Austin",
+   "fuente": "Billings Gazette",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbnAycDcxS1NvUE1ndmhqSjc4N2lJWVpIWTZiVzc0dHdON1VpSEVIQ2cybTl4V3BlNV9CbzdCenE2ZnRmSjBlTy0wblV2RzZMNVFnMGFwQlo1RUV5RDR6dlN5NnkyUUdpMElYZ0R0SW02aXpaSjBMRzZuS1Q5OWNzeg?oc=5",
+   "fecha": "2026-12-20T05:51:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "32c33e48efa8"
+  },
+  {
+   "titulo": "Strait of Hormuz energy flows recover to 80%, Iranian oil remains blocked: Rubio",
+   "fuente": "The Economic Times",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSkNkejZCTEpHd1kzLXZtX2Npb3puZXdRRFJhenhTaGc2cE12OVhCWElSNVJyZk5sREtsQUpyWnpsTWJLZzcxbVFOSmw1UWtQX3ZzUFZ3bk1VM01URTM1UXVsNlFjU0t4QlI1OWJjM1Z0Q0ZuWFpkdnZSdUdhUDBROUFLMFFEVVItanhNRDFwb2QwaGFEY0JDNWRSbFRLSWF1Z3U5am80Q01jRGR5OGlISTk1YXh1blJqWks1c3Nzc1BhLUVsUlJaYlR1OTc4ODdtRVhxVTN5RExxQlJVbVJMZGZKTlN1U3NWZFpxLUVHNGJ0UWRZaWtPWEFR0gH_AUFVX3lxTE8xRkgtN1dZUkpkbkplSEN5cWxFUzhqOXBIUXY1Mlo0MG5uWkh6R0tQMGxxMGk2VlJhemZldmNNanhqY1Z2RWoyRUpaQkYwX1VaVnNjbDhHYkVyb2UtT25wUThpSEdTX2ptYzZlQVRuUnhXS0FqR3RPcUVXQXNQR2pXUHlfYUhuMEdXelZKdWRaYTV5WDVBVFpjUlMxRk9GX1BvVzZqLU1vaXNfb2NqcVlmTEFFaWtXaTlYX01QRGtTaURQS0tkd2QxRW5ZRXBJOU5kTzFXOGt3V1QydllzQ2pHWkVfXy1uN3MzUTMyV1VyWFFzeVp3UTVYTjJQSTh6UQ?oc=5",
+   "fecha": "2026-12-20T05:47:50+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "4c0012634dc5"
+  },
+  {
+   "titulo": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+   "fecha": "2026-12-20T05:44:55+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+   "id": "90c44679d98a"
+  },
+  {
+   "titulo": "In Kharkiv, Some People collective keeps culture alive despite war",
+   "fuente": "France 24",
+   "fuente_id": "france24",
+   "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+   "fecha": "2026-12-20T05:43:51+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "In Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes. In 2023, the Some People collective opened the Centre for New Culture in a former Soviet factory, aiming to keep young creative people in Ukraine's second-largest city. The cent",
+   "id": "82882b978ca5"
+  },
+  {
+   "titulo": "Se acaba el tiempo para comprar acciones de Sabadell y cobrar su dividendo navideño, del 2,1% de rentabilidad",
+   "fuente": "El Economista",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOYWN3aW9oRHVaR3RrTHZsRUZWRnFYcE9reWd6N09CWERSdkdvR2xXcXd1dHBoRkJuU1RIUnlxXzhFOGtyYjRaMzNNbzJqQVpISWJaOG1oT0ZPeE84Q3JpX05YcUh1bVJfNG1iSm1Pa0t2NUNHcGFYanVVak5tMGNaR2pFbmtSNlJmVmM4ckxUc09jYW5aNm9aQWphR21Tb2lYYmV6V0dOamdLbjIyOHpMLXZqcVUyclYyR3QzY3gzeVR5ek5QN0lSUDJ1TVdHZnlhYmM3OGxsck8wMkZCdjk5dTBSNmJnMHFJRV93dHo2NlZyOFFSRTZ1YmY3NjJSVDFYZ3NzdEZKSHlKZWQ4MktDLURja9IB_gFBVV95cUxNTFBlZVJGZHJVZkg1YmlLSUlWVkM1NzJJSHNTMnpiSzBvdENLYW1lZDRFTWM3MjBhWUwtS2cwcE5VTm15RTlyS3RDRHM3cDhaalFiXzJrNFVCN25uUlcyeThPT0xkMzY2TkJJbGdlVjU1eHI5emxBWjh5NkkyOG9XanJBMjlkQnhDbE9lYUFqRDJLdS1uOG53cXl3cHJaXzdmRVFLVnhlNkhfZHJrZFhxUTRad0hGLXIxT1Fycll1VHQyMGN3U0diNlFXV1RoRG9fTEtDSE5JQjZkeTdQc0luOWtRd1hUMzdfci10MGtRSnFXX1lqMWRLWFFoQmc5QQ?oc=5",
+   "fecha": "2026-12-20T05:35:50+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "89549acafbf0"
+  },
+  {
+   "titulo": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
+   "fuente": "The Motley Fool",
+   "fuente_id": "gn_markets_en",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3Azb2wxWDk0QThlQkpaSmwxUUxCZUpNTnpPT3l0T2xyQjFVTUJCY04zTmtONGFGWnBZc0k3UFNzRFZmSkZ1ZTBhQ2RUdXJhVjVOYlc3UXhkN2xQNlVPUVh2SkdKQmVXN3hpOV83ZVl1REh4bGtFdVZ2Ri1pdkFBWWxxQzdXcG0xcHAwMlh6SVJjTV83SzREQTJVWlN2ZnItUXBPYmRkUXVzY2VHVVIxLWkzamdFWHNtdjhRYjJJOFhGcWs?oc=5",
+   "fecha": "2026-12-20T05:30:53+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "a4ac61b34eeb"
+  },
+  {
+   "titulo": "Si mañana cae la bolsa, ¿sabes qué harías con tu cartera?",
+   "fuente": "Estrategias de Inversión",
+   "fuente_id": "gn_mercados_es",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWVFeWZYS0o3clJZaG40WG50NnBCWVJPcldLSmdrRnI0UG8yT0NEQUNqWXc4WF81TmZFb0JWemlySURqbE5kNXJUd01OcnlwRGl6eTRFa3l3V2Q1TVZUQjdJUlZxSG1Sc0pNZUhsNVlxYTFoN3YyMVl3UHRxSmtCMVVVQW9ISS1LTjNDVGc2NUUtTEUwRm5EYmEwNXFPLXJHb2RFT0FvQUw2RmpzbUtDUzN6N0pCX0JMU2kwMVBhU1RUeGI1Vmc?oc=5",
+   "fecha": "2026-12-20T05:30:00+00:00",
+   "tipo": "agregador",
+   "idioma": "es",
+   "peso": 2,
+   "resumen": "",
+   "id": "ba2068fadb96"
+  },
+  {
+   "titulo": "As tribes fight prediction markets in court, a handful see a business opportunity",
+   "fuente": "Santa Fe New Mexican",
+   "fuente_id": "gn_markets_en",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdHlPQVVBVmsxTDRZY1VjM29PYXhwTjlxMkFmN1NPSm4wWWN0S3JuM2lFSS15TmVRcFNabDRkbXVVOHFfY3RHLXhHaFFkeDQxLTVVSFZSeDZfR0dXNGdhUGlCWHY0WnJVaXlpYUdIeVNpcVhpdlVOMjBia0d1Sk9ISEpFYXdPdldYeF9ObWpyaldJdEZQR2dGcXdQVVVjU3FaMGZIUnVxWmw4NzNvcFNGQjcxOUtLSEE3Rk9CMEN6dkEyaUFsbUpGbmxfQWRSNGdSZGZVZmNYYnB6WV9ZeE9XV0FqSjIydUtEckc0WllwUGxpcW5zNThfcTRoMHgxTE52Q2JueA?oc=5",
+   "fecha": "2026-12-20T05:30:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "ba7673d4b52e"
+  },
+  {
+   "titulo": "‘Only Iranian oil is blocked’: Rubio claims Hormuz flows restored to 80%",
+   "fuente": "The Times of India",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZmNtZ0VDS0F5dU5IZG1nSTczZV9iOEUwRXZGQTJrbjNPUlRXTXZwOTY5a3MwQ08tTEdiRVA3VVBlcXZtb01LQ1JOVFkzNUhJQ29QQ1F4M3BRZnZyVkJ3UUFtWTVkanRwWjFOdXBMcXVSSEF0NDF2UWdwZ2dwbzExSVdEeDZKbF9wT1czbkdnbjBCTHc1UzBUXzA2bWswZ19PNmhzeGswS01xb0llSnl4NGxJaFpZYTNFMkhSMVVtSno3aFZWdU9oSVlaV3hOeEd2dG00b05n0gHbAUFVX3lxTE9JcUJjLUw4X3ZtYUpzYWc3UU81NDJZQWJlRTJyNk00WUs1cG1fdGxpTllkbXJkNWNadXV6RHdVZHNIR3JQVUp4TmdWTElXazJySVVNaXhoUmJhZFNLMGtoTHZONU5CVS1UZmwyUEdYTnMzZmVLY2dlYUExMy1FTkFuSDdfRTRnYVFwSEJfbV8tWFpvSl9sZng4X1BkeWVWVVJJWlhSZF85ZXF4eGN0cUFDc241SEpzM0RaSlZ6OGxQc0JVRWtUdndyZERIUjYtcHU0TC1FTEZJVXFKYw?oc=5",
+   "fecha": "2026-12-20T05:25:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "1ac96f42ad53"
+  },
+  {
+   "titulo": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
+   "fuente": "Yahoo Finance",
+   "fuente_id": "gn_markets_en",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2xQX3NmUXlDcjR6SDh4NzFBX1NQQldmV0hHQ2k3Y25GSDVlcmUzalZMQmpPQ0RPU2FyUHJhclBuLWFqa1ZQWndxdFZKc29YaG42WlV2c0F3ZjVVTkV6MENRazI2dE1FcEFpeXRkdWV1Vk1vNUl5LTJVbjZrbHR4eUhjLVNqWElBQ3pNcW95SDM4NWF1VXBtUFZQYTZsRDA?oc=5",
+   "fecha": "2026-12-20T05:22:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "b628903564b1"
+  },
+  {
+   "titulo": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+   "fuente": "France 24",
+   "fuente_id": "france24",
+   "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+   "fecha": "2026-12-20T05:19:35+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a traditional Moscow ally, has yet to say what caused the disas",
+   "id": "8884971fb202"
+  },
+  {
+   "titulo": "Iran's military chief warns of 'greater risk' to US troops if war resumes",
+   "fuente": "Middle East Eye",
+   "fuente_id": "gn_geo_en",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY3Vsem8zeFVTemU3V1pNMHZROGJrYlg3QnVLYzA0RVRpRmtHd09uckQ0MnV2VGZweTNtRENTblQ3cm5SMVJVRDhjbmdocGtxYnNNaFhmaTdNUVZtRzlTS29vQlFqNTNLcW8xcnRlTHQxb1JVWmphVWF5bnhGTlQ1ZXZjbkJ0S3BxWnY0LVNJZWNBTzJ6eGIzWTU0RGRNY1IyZUtoaWgzUklmV3VzRDUtel92RTlKc3VHel9LQnF3?oc=5",
+   "fecha": "2026-12-20T05:18:00+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "63d174c6aea1"
+  },
+  {
+   "titulo": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+   "fuente": "Al Jazeera",
+   "fuente_id": "aljazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+   "fecha": "2026-12-20T05:17:46+00:00",
+   "tipo": "geopolitica",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+   "id": "6dc660493290"
+  },
+  {
+   "titulo": "What the Oil Field Taught Me That Yale Couldn’t",
+   "fuente": "The Free Press",
+   "fuente_id": "gn_oil_en",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5X2tQQ2treXhaM0MzeWwxd0dZcUxJN0wxQjh3bXh6blAzVTFpVk5ZOEt3NHBtaXc3aHlqX3NvclZrWWd4MUtiUERDaVU4ZDByR0EtT0pZay1EOU5CN0hvMlRB?oc=5",
+   "fecha": "2026-12-20T05:02:55+00:00",
+   "tipo": "agregador",
+   "idioma": "en",
+   "peso": 2,
+   "resumen": "",
+   "id": "12a5022a6f82"
   }
  ],
- "num_titulares": 311,
+ "num_titulares": 278,
  "aviso_legal": "Herramienta personal de apoyo a la decisión. No es asesoramiento financiero. Las rentabilidades pasadas no garantizan rentabilidades futuras."
 }
