@@ -340,5 +340,17 @@
    "aranceles_sanciones",
    "banco_central_endurece"
   ]
+ },
+ {
+  "fecha": "2026-12-21",
+  "postura": "mantener_plan",
+  "puntuacion": 2.6,
+  "regimen": "expansion",
+  "eventos": [
+   "conflicto_militar",
+   "shock_petroleo",
+   "aranceles_sanciones",
+   "desescalada_acuerdo"
+  ]
  }
 ]
