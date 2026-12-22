@@ -352,5 +352,17 @@
    "aranceles_sanciones",
    "desescalada_acuerdo"
   ]
+ },
+ {
+  "fecha": "2026-12-22",
+  "postura": "mantener_plan",
+  "puntuacion": 2.6,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "aranceles_sanciones",
+   "shock_petroleo",
+   "banco_central_endurece"
+  ]
  }
 ]
