@@ -364,5 +364,17 @@
    "shock_petroleo",
    "banco_central_endurece"
   ]
+ },
+ {
+  "fecha": "2026-12-23",
+  "postura": "mantener_plan",
+  "puntuacion": 2.6,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "desescalada_acuerdo",
+   "aranceles_sanciones",
+   "pandemia"
+  ]
  }
 ]
