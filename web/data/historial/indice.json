@@ -376,5 +376,18 @@
    "aranceles_sanciones",
    "pandemia"
   ]
+ },
+ {
+  "fecha": "2026-12-24",
+  "postura": "mantener_plan",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "desescalada_acuerdo",
+   "aranceles_sanciones",
+   "elecciones_politica",
+   "shock_petroleo"
+  ]
  }
 ]

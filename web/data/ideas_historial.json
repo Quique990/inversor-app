@@ -22,8 +22,12 @@
    "precio_desde": 50.64,
    "ref_desde": 167.74000549316406,
    "senal_desde": 6,
-   "resultado_pct": 7.15,
-   "referencia_pct": -0.76
+   "resultado_pct": 13.11,
+   "referencia_pct": 0.88,
+   "hasta": "2026-12-24",
+   "precio_hasta": 57.28,
+   "ref_hasta": 169.22000122070312,
+   "motivo_fin": "tarde"
   },
   {
    "id": "XDW0",
@@ -46,14 +50,14 @@
    "precio_desde": 107.205,
    "ref_desde": 166.4600067138672,
    "senal_desde": 4,
-   "resultado_pct": 0.0,
-   "referencia_pct": 0.0
+   "resultado_pct": -0.42,
+   "referencia_pct": 1.66
   }
  ],
  "resumen": {
-  "cerrados": 2,
-  "abiertos": 2,
-  "ganan_a_referencia": 2,
-  "ventaja_media_pct": 0.71
+  "cerrados": 3,
+  "abiertos": 1,
+  "ganan_a_referencia": 3,
+  "ventaja_media_pct": 4.55
  }
 }
