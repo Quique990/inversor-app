@@ -50,13 +50,23 @@
    "precio_desde": 107.205,
    "ref_desde": 166.4600067138672,
    "senal_desde": 4,
-   "resultado_pct": -0.42,
-   "referencia_pct": 1.66
+   "resultado_pct": -0.51,
+   "referencia_pct": 2.34
+  },
+  {
+   "id": "XDW0",
+   "tema": "Energía (petroleras)",
+   "desde": "2026-12-25",
+   "precio_desde": 70.08,
+   "ref_desde": 170.36000061035156,
+   "senal_desde": 4,
+   "resultado_pct": 0.0,
+   "referencia_pct": 0.0
   }
  ],
  "resumen": {
   "cerrados": 3,
-  "abiertos": 1,
+  "abiertos": 2,
   "ganan_a_referencia": 3,
   "ventaja_media_pct": 4.55
  }

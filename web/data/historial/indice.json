@@ -389,5 +389,18 @@
    "elecciones_politica",
    "shock_petroleo"
   ]
+ },
+ {
+  "fecha": "2026-12-25",
+  "postura": "precaucion",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "desescalada_acuerdo",
+   "shock_petroleo",
+   "aranceles_sanciones",
+   "banco_central_endurece"
+  ]
  }
 ]
