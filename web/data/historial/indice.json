@@ -402,5 +402,18 @@
    "aranceles_sanciones",
    "banco_central_endurece"
   ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "postura": "precaucion",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "desescalada_acuerdo",
+   "shock_petroleo",
+   "aranceles_sanciones",
+   "crisis_bancaria_credito"
+  ]
  }
 ]
