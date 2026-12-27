@@ -415,5 +415,18 @@
    "aranceles_sanciones",
    "crisis_bancaria_credito"
   ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "postura": "precaucion",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "shock_petroleo",
+   "desescalada_acuerdo",
+   "elecciones_politica",
+   "senales_recesion"
+  ]
  }
 ]
