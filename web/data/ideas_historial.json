@@ -50,8 +50,8 @@
    "precio_desde": 107.205,
    "ref_desde": 166.4600067138672,
    "senal_desde": 4,
-   "resultado_pct": -0.51,
-   "referencia_pct": 2.34
+   "resultado_pct": -0.55,
+   "referencia_pct": 3.1
   },
   {
    "id": "XDW0",
@@ -60,8 +60,8 @@
    "precio_desde": 70.08,
    "ref_desde": 170.36000061035156,
    "senal_desde": 4,
-   "resultado_pct": 0.0,
-   "referencia_pct": 0.0
+   "resultado_pct": 0.84,
+   "referencia_pct": 0.74
   }
  ],
  "resumen": {
