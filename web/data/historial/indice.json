@@ -441,5 +441,17 @@
    "shock_petroleo",
    "desescalada_acuerdo"
   ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "postura": "precaucion",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "aranceles_sanciones",
+   "shock_petroleo",
+   "desescalada_acuerdo"
+  ]
  }
 ]
