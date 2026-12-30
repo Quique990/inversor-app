@@ -453,5 +453,18 @@
    "shock_petroleo",
    "desescalada_acuerdo"
   ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "postura": "mantener_plan",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "desescalada_acuerdo",
+   "shock_petroleo",
+   "banco_central_relaja",
+   "elecciones_politica"
+  ]
  }
 ]
