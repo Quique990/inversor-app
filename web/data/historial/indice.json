@@ -466,5 +466,18 @@
    "banco_central_relaja",
    "elecciones_politica"
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "postura": "precaucion",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "aranceles_sanciones",
+   "desescalada_acuerdo",
+   "shock_petroleo",
+   "elecciones_politica"
+  ]
  }
 ]

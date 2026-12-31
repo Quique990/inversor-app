@@ -66,11 +66,21 @@
    "precio_hasta": 71.68,
    "ref_hasta": 173.13999938964844,
    "motivo_fin": "sin_senal"
+  },
+  {
+   "id": "XDW0",
+   "tema": "Energía (petroleras)",
+   "desde": "2026-12-31",
+   "precio_desde": 71.68,
+   "ref_desde": 173.13999938964844,
+   "senal_desde": 5,
+   "resultado_pct": 0.0,
+   "referencia_pct": 0.0
   }
  ],
  "resumen": {
   "cerrados": 4,
-  "abiertos": 1,
+  "abiertos": 2,
   "ganan_a_referencia": 4,
   "ventaja_media_pct": 3.57
  }
