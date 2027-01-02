@@ -75,13 +75,17 @@
    "ref_desde": 173.13999938964844,
    "senal_desde": 5,
    "resultado_pct": 0.0,
-   "referencia_pct": 0.0
+   "referencia_pct": 0.0,
+   "hasta": "2027-01-02",
+   "precio_hasta": 71.68,
+   "ref_hasta": 173.13999938964844,
+   "motivo_fin": "sin_senal"
   }
  ],
  "resumen": {
-  "cerrados": 4,
-  "abiertos": 2,
+  "cerrados": 5,
+  "abiertos": 1,
   "ganan_a_referencia": 4,
-  "ventaja_media_pct": 3.57
+  "ventaja_media_pct": 2.86
  }
 }

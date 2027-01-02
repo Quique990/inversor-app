@@ -492,5 +492,17 @@
    "shock_petroleo",
    "elecciones_politica"
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "postura": "mantener_plan",
+  "puntuacion": 0,
+  "regimen": "inflacion_alta",
+  "eventos": [
+   "conflicto_militar",
+   "desescalada_acuerdo",
+   "aranceles_sanciones",
+   "valoraciones_burbuja"
+  ]
  }
 ]
